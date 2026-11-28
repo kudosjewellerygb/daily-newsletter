@@ -5,33 +5,33 @@
     "weekday_zh": "星期六",
     "title": "速报 2026-11-28 (Saturday) — World, UK, China & Kuching",
     "mp3_filename": "subao-2026-11-28.mp3",
-    "file_size_bytes": 3860252,
-    "duration_sec": 454.76,
+    "file_size_bytes": 4903268,
+    "duration_sec": 584.35,
     "pub_date_rfc2822": "Sat, 28 Nov 2026 21:00:00 +0000",
     "chapter_starts_sec": {
       "global": 0.0,
-      "uk": 124.76,
-      "cn": 247.92,
-      "my": 336.95
+      "uk": 155.45,
+      "cn": 323.76,
+      "my": 443.16
     },
     "sections": [
       {
         "heading": "全球",
         "items": [
           {
-            "headline": "阿根廷阻止福克兰群岛石油钻探计划遭英国驳回",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+            "headline": "国际海洋法法庭驳回阿根廷停止福克兰群岛外海石油勘探请求",
+            "source_media": "UN News",
+            "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
           },
           {
-            "headline": "加沙医疗诊所遭以色列空袭酿成两名医护人员死亡",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+            "headline": "缅甸军方发动多起空袭造成婚礼现场与学校数十名平民惨死",
+            "source_media": null,
+            "source_url": null
           },
           {
-            "headline": "阿富汗一处弹药库附近发生爆炸造成十名学生丧生",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+            "headline": "以色列空袭加沙地带医疗诊所致无国界医生组织两名员工死亡",
+            "source_media": null,
+            "source_url": null
           }
         ]
       },
@@ -39,24 +39,24 @@
         "heading": "英国",
         "items": [
           {
-            "headline": "英国数百万民众因发生网络安全事件无法使用福利及养老金服务",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss"
+            "headline": "威尔士王妃凯特推出抗癌纪录片以真挚独白卸下王室“坚强面具”",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/kate-in-tears-over-her-childrens-voice-messages-in-cancer-documentary-13617149"
           },
           {
-            "headline": "英国药房在药品持续短缺期间获准替代分发处方药物",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss"
+            "headline": "伦敦东区16岁少女遇害案告破：嫌疑人在保释期间涉嫌谋杀被捕",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/man-arrested-on-suspicion-of-murdering-16-year-old-girl-in-east-london-13617507"
           },
           {
-            "headline": "英国政府计划规定学校在日常课程中设立儿童阅读休闲时间",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss"
+            "headline": "英格兰与威尔士发布司法新指引要求法庭审判中彻底纠正强奸偏见",
+            "source_media": null,
+            "source_url": null
           },
           {
-            "headline": "英国NHS负责人警告随着医院患者激增流感将迎来可怕高峰",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr20?at_medium=RSS&at_campaign=rss"
+            "headline": "英国政府新学年课程改革出台：学校将强制设定日常儿童阅读时间",
+            "source_media": null,
+            "source_url": null
           }
         ]
       },
@@ -64,19 +64,19 @@
         "heading": "中国",
         "items": [
           {
-            "headline": "台湾地区九合一选举投票结束并紧锣密鼓展开全台开票",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss"
+            "headline": "台湾2026“九合一”地方选举投票结束：民进党斩获颇丰引发北京关注",
+            "source_media": null,
+            "source_url": null
           },
           {
-            "headline": "国际媒体关注中国崛起背景下异议人士声音正逐渐被淹没",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.co.uk/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss"
+            "headline": "中国软实力扩张背后的异议声音：批评人士称其独立发声正被持续淹没",
+            "source_media": null,
+            "source_url": null
           },
           {
-            "headline": "北京表示面对特朗普新一轮关税威胁保留采取必要措施权利",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
+            "headline": "华盛顿政坛对美中高层互动深感错愕：美国对华批评者质疑特朗普及涉华政策",
+            "source_media": null,
+            "source_url": null
           }
         ]
       },
@@ -84,19 +84,19 @@
         "heading": "马来西亚（古晋·砂拉越）",
         "items": [
           {
-            "headline": "砂拉越砂盟候选人阿迪尔拿里胡在实文然州选区不战而胜",
+            "headline": "第13届砂拉越州选举提名日结束：砂政盟（GPS）狂扫29席实现创纪录无战事当选",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "砂政盟寻求连任石隆门候选人亨利哈里拟将石隆门打造为印尼访客交通枢纽",
             "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/aidel-lariwoo-retains-sadong-jaya-seat-unopposed/"
+            "source_url": "https://dayakdaily.com/gps-tasik-biru-candidate-plans-to-position-bau-as-transit-hub-for-indonesian-visitors/"
           },
           {
-            "headline": "砂拉越选举委员会确认本届州选共有二十九个议席不战而胜",
-            "source_media": "Malay Mail / Local",
-            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53aGN0WUhQcUpZaGFLSUVYLXZ6WUJNcU5nQ3lqRFlXYTkyZ2FzT2JmQzZVaVVvYi1qdDVORWZ6N0EtNXdUdDViZ2d5OUtEYTlx?oc=5"
-          },
-          {
-            "headline": "砂拉越州选举提名程序顺利完成总计迎来一百六十八名候选人",
-            "source_media": "Malay Mail / Local",
-            "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTVWQk9CcWVyN0c0OUE4YVY1MjE0bE1KMmZ1T2N5emhxQUg5ekNSeGoyT3VpU1R3Qi14M2w3eC1IVkpsRHk1MXpvOUF6THRmVmE5dkpoZlNmb185dU9LVHFYSHg3YWt2NDh6TFZ0ZGRVazJWYkV1dTBuNVRqYXpIUUpVclFBeTJKSENOaldrdlFSUUxVUm5feQ?oc=5"
+            "headline": "三马拉朱州议席爆发三方混战：GPS迎战达雅党与砂肯雅兰党夹击",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/samalaju-set-for-three-cornered-battle-between-gps-pbds-pbk/"
           }
         ]
       }
