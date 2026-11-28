@@ -1,10 +1,4 @@
 #!/usr/bin/env python3
-"""
-Synthesize the 4-region dual-host Chinese conversational podcast segments from 速报播客脚本-YYYY-MM-DD.md
-using edge-tts (Male: zh-CN-YunxiNeural, Female: zh-CN-XiaoxiaoNeural) and merge turns
-per segment in fixed order: global.wav -> uk.wav -> cn.wav -> my.wav ready for build_podcast.py.
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -19,39 +13,47 @@ import edge_tts
 
 SEGMENT_ORDER = ("global", "uk", "cn", "my")
 
-SEGMENT_MAP = {
-    "速报·全球篇": "global",
-    "速报·英国篇": "uk",
-    "速报·中国篇": "cn",
-    "速报·古晋砂拉越篇": "my",
-    "速报·古晋篇": "my",
-    "速报·马来西亚篇": "my",
-    "速报·马来西亚（古晋·砂拉越）篇": "my",
-}
-
 VOICE_MAP = {
     "小云": "zh-CN-YunxiNeural",
     "小晓": "zh-CN-XiaoxiaoNeural",
 }
 
 
+def detect_segment_key(heading: str) -> str | None:
+    if "全球" in heading or "世界" in heading or "World" in heading:
+        return "global"
+    if "英国" in heading or "UK" in heading:
+        return "uk"
+    if "中国" in heading or "China" in heading:
+        return "cn"
+    if any(k in heading for k in ("古晋", "砂拉越", "马来西亚", "Kuching", "Sarawak", "Malaysia")):
+        return "my"
+    return None
+
+
 def parse_script(script_path: Path) -> dict[str, list[tuple[str, str]]]:
     segments: dict[str, list[tuple[str, str]]] = {k: [] for k in SEGMENT_ORDER}
     current_key: str | None = None
-    line_re = re.compile(r"^\*\*(.+?)\*\*[：:]\s*(.+)$")
+    line_re = re.compile(r"^(?:[-*]\s*)?(?:\*\*)?(小云|小晓)\s*[：:]?(?:\*\*)?\s*[：:]?\s*(.+)$")
 
     for raw in script_path.read_text(encoding="utf-8").splitlines():
         line = raw.strip()
-        if line.startswith("## "):
-            heading = line[3:].strip()
-            current_key = SEGMENT_MAP.get(heading)
+        if not line:
+            continue
+        if line.startswith("## ") or line.startswith("### "):
+            heading = re.sub(r"^#+\s*", "", line).strip()
+            detected = detect_segment_key(heading)
+            if detected is not None:
+                current_key = detected
             continue
         if current_key is None:
             continue
         m = line_re.match(line)
         if m:
-            speaker, text = m.group(1).strip(), m.group(2).strip()
-            segments[current_key].append((speaker, text))
+            speaker = m.group(1).strip()
+            text = re.sub(r"^[：:]\s*", "", m.group(2).strip())
+            if text:
+                segments[current_key].append((speaker, text))
     return segments
 
 
