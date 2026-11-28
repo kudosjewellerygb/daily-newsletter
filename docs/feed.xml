@@ -5,7 +5,7 @@
     <link>https://kudosjewellerygb.github.io/daily-newsletter/</link>
     <language>zh-cn</language>
     <description>Daily 21:00 UK conversational Chinese news briefing covering 13 verified stories in fixed order: World News (3), UK (4), China full-scope (3), and Kuching, Sarawak / Malaysia (3).</description>
-    <lastBuildDate>Sat, 28 Nov 2026 12:03:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:01:07 +0000</lastBuildDate>
     <atom:link href="https://kudosjewellerygb.github.io/daily-newsletter/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Kelvin Daily Briefing</itunes:author>
     <itunes:subtitle>每日速报 · World, UK, China &amp; Kuching Conversational News Podcast</itunes:subtitle>
@@ -25,6 +25,43 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>速报 2026-11-28 (Saturday) — World, UK, China &amp; Kuching</title>
+      <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-11-28</link>
+      <guid isPermaLink="false">kelvin-daily-briefing-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 +0000</pubDate>
+      <description>Daily 4-region Chinese news podcast (2026-11-28, Saturday) — World, UK, China &amp; Kuching.
+
+Chapters:
+00:00 全球 · World News
+02:05 英国 · UK
+04:08 中国 · China
+05:37 古晋·砂拉越 · Kuching
+
+Headlines:
+[全球]
+1. 阿根廷阻止福克兰群岛石油钻探计划遭英国驳回
+2. 加沙医疗诊所遭以色列空袭酿成两名医护人员死亡
+3. 阿富汗一处弹药库附近发生爆炸造成十名学生丧生
+[英国]
+1. 英国数百万民众因发生网络安全事件无法使用福利及养老金服务
+2. 英国药房在药品持续短缺期间获准替代分发处方药物
+3. 英国政府计划规定学校在日常课程中设立儿童阅读休闲时间
+4. 英国NHS负责人警告随着医院患者激增流感将迎来可怕高峰
+[中国]
+1. 台湾地区九合一选举投票结束并紧锣密鼓展开全台开票
+2. 国际媒体关注中国崛起背景下异议人士声音正逐渐被淹没
+3. 北京表示面对特朗普新一轮关税威胁保留采取必要措施权利
+[马来西亚（古晋·砂拉越）]
+1. 砂拉越砂盟候选人阿迪尔拿里胡在实文然州选区不战而胜
+2. 砂拉越选举委员会确认本届州选共有二十九个议席不战而胜
+3. 砂拉越州选举提名程序顺利完成总计迎来一百六十八名候选人</description>
+      <enclosure url="https://kudosjewellerygb.github.io/daily-newsletter/episodes/subao-2026-11-28.mp3" length="3860252" type="audio/mpeg" />
+      <itunes:duration>07:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://kudosjewellerygb.github.io/daily-newsletter/cover.jpg" />
+    </item>
     <item>
       <title>速报 2026-11-27 (Friday) — World, UK, China &amp; Kuching</title>
       <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-11-27</link>

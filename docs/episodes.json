@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-11-28",
+    "weekday_en": "Saturday",
+    "weekday_zh": "星期六",
+    "title": "速报 2026-11-28 (Saturday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-11-28.mp3",
+    "file_size_bytes": 3860252,
+    "duration_sec": 454.76,
+    "pub_date_rfc2822": "Sat, 28 Nov 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 124.76,
+      "cn": 247.92,
+      "my": 336.95
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "阿根廷阻止福克兰群岛石油钻探计划遭英国驳回",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "加沙医疗诊所遭以色列空袭酿成两名医护人员死亡",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "阿富汗一处弹药库附近发生爆炸造成十名学生丧生",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国数百万民众因发生网络安全事件无法使用福利及养老金服务",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c8wy5p6pv2e2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国药房在药品持续短缺期间获准替代分发处方药物",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国政府计划规定学校在日常课程中设立儿童阅读休闲时间",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国NHS负责人警告随着医院患者激增流感将迎来可怕高峰",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ndxdjr20?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "台湾地区九合一选举投票结束并紧锣密鼓展开全台开票",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "国际媒体关注中国崛起背景下异议人士声音正逐渐被淹没",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.co.uk/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "北京表示面对特朗普新一轮关税威胁保留采取必要措施权利",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越砂盟候选人阿迪尔拿里胡在实文然州选区不战而胜",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/aidel-lariwoo-retains-sadong-jaya-seat-unopposed/"
+          },
+          {
+            "headline": "砂拉越选举委员会确认本届州选共有二十九个议席不战而胜",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53aGN0WUhQcUpZaGFLSUVYLXZ6WUJNcU5nQ3lqRFlXYTkyZ2FzT2JmQzZVaVVvYi1qdDVORWZ6N0EtNXdUdDViZ2d5OUtEYTlx?oc=5"
+          },
+          {
+            "headline": "砂拉越州选举提名程序顺利完成总计迎来一百六十八名候选人",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTVWQk9CcWVyN0c0OUE4YVY1MjE0bE1KMmZ1T2N5emhxQUg5ekNSeGoyT3VpU1R3Qi14M2w3eC1IVkpsRHk1MXpvOUF6THRmVmE5dkpoZlNmb185dU9LVHFYSHg3YWt2NDh6TFZ0ZGRVazJWYkV1dTBuNVRqYXpIUUpVclFBeTJKSENOaldrdlFSUUxVUm5feQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-27",
     "weekday_en": "Friday",
     "weekday_zh": "星期五",
