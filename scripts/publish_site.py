@@ -492,6 +492,7 @@ def publish_episode(
     docs_dir: Path,
     base_url: str,
     config: dict[str, Any],
+    keep_days: int | None = None,
 ) -> dict[str, Any]:
     if not mp3_path.exists():
         raise FileNotFoundError(f"MP3 file not found: {mp3_path}")
@@ -560,19 +561,41 @@ def publish_episode(
     episodes.append(ep_record)
     episodes.sort(key=lambda e: e["date"], reverse=True)
 
+    # Rolling 14-day retention cleanup: keep only latest 2 weeks
+    site_cfg = config.get("podcast_site", {})
+    retention_days = keep_days if keep_days is not None else int(site_cfg.get("retention_days", 14))
+    pruned_files: list[str] = []
+    if retention_days > 0 and episodes:
+        newest_date = dt.date.fromisoformat(episodes[0]["date"])
+        cutoff_date = newest_date - dt.timedelta(days=retention_days - 1)
+        kept: list[dict[str, Any]] = []
+        for ep in episodes:
+            try:
+                ep_d = dt.date.fromisoformat(ep["date"])
+            except Exception:
+                continue
+            if ep_d >= cutoff_date and len(kept) < retention_days:
+                kept.append(ep)
+        episodes = kept
+        kept_filenames = {e["mp3_filename"] for e in episodes}
+        for mp3_file in sorted(episodes_dir.glob("*.mp3")):
+            if mp3_file.name not in kept_filenames:
+                mp3_file.unlink(missing_ok=True)
+                pruned_files.append(mp3_file.name)
+
     ledger_path.write_text(json.dumps(episodes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    site_cfg = config.get("podcast_site", {})
     rss_xml = build_rss_xml(episodes, base_url, site_cfg)
     (docs_dir / "feed.xml").write_text(rss_xml, encoding="utf-8")
     (docs_dir / "index.html").write_text(build_web_player_html(site_cfg), encoding="utf-8")
-    # Ensure GitHub Pages serves cleanly without Jekyll interference
     (docs_dir / ".nojekyll").write_text("", encoding="utf-8")
 
     return {
         "ok": True,
         "date": date_str,
         "episode_count": len(episodes),
+        "retention_days": retention_days,
+        "pruned_mp3_files": pruned_files,
         "player_url": f"{base_url}/",
         "rss_url": f"{base_url}/feed.xml",
         "mp3_url": f"{base_url}/episodes/{mp3_filename}",
@@ -593,6 +616,7 @@ def main() -> int:
         help="Output static site folder (default: docs/)",
     )
     parser.add_argument("--base-url", default=None, help="Public HTTPS base URL (e.g. https://user.github.io/daily-newsletter)")
+    parser.add_argument("--keep-days", type=int, default=None, help="Rolling retention window in days (default: 14 from config)")
     parser.add_argument(
         "--config",
         type=Path,
@@ -602,7 +626,7 @@ def main() -> int:
 
     config = json.loads(args.config.read_text(encoding="utf-8"))
     base_url = resolve_base_url(args.base_url, config)
-    report = publish_episode(args.date, args.mp3, args.briefing, args.docs_dir, base_url, config)
+    report = publish_episode(args.date, args.mp3, args.briefing, args.docs_dir, base_url, config, keep_days=args.keep_days)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0
 
