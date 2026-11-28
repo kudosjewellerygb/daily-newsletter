@@ -1,0 +1,59 @@
+name: Daily Newsletter (21:00 UK Podcast & RSS)
+
+on:
+  schedule:
+    - cron: "0 20,21 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Optional YYYY-MM-DD date override (leave blank for today UK)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ffmpeg & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install --quiet -r requirements.txt
+
+      - name: Generate daily podcast & update RSS + Web Player
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python3 scripts/run_autonomous.py --enforce-london-hour 21
+          elif [ -n "${{ github.event.inputs.date }}" ]; then
+            python3 scripts/run_autonomous.py --date "${{ github.event.inputs.date }}"
+          else
+            python3 scripts/run_autonomous.py
+          fi
+
+      - name: Commit & push updated RSS feed, Web Player, and MP3
+        run: |
+          git config user.name "daily-newsletter-bot"
+          git config user.email "daily-newsletter-bot@users.noreply.github.com"
+          git add docs/ daily-headlines-latest.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish daily briefing $(TZ=Europe/London date +%Y-%m-%d)"
+            git push
+          else
+            echo "No new episode generated on this trigger."
+          fi
