@@ -142,7 +142,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Autonomous 21:00 UK daily-newsletter runner.")
     parser.add_argument("--date", default=None, help="Override date YYYY-MM-DD (default: today in Europe/London)")
     parser.add_argument("--enforce-london-hour", type=int, default=None, help="Exit 0 early if Europe/London hour != N (handles GMT/BST)")
-    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL", "gemini-2.5-flash"))
+    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL", "gemini-3.8-flash"))
     parser.add_argument("--base-url", default=None, help="Public site base URL for RSS feed")
     args = parser.parse_args()
 
