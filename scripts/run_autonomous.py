@@ -1,28 +1,21 @@
 #!/usr/bin/env python3
-"""
-Autonomous daily 21:00 (Europe/London) runner for GitHub Actions (or any always-on server).
-Uses Google Gemini API with Google Search grounding (free tier available via Google AI Studio)
-to gather & verify the 13 stories in exact order (World 3 -> UK 4 -> China uncensored 3 -> Kuching 3),
-generates the conversational dual-host Chinese script, synthesizes audio via edge-tts, mixes 1.0x MP3
-with warm light chapter start/end music, publishes to `docs/feed.xml` & `docs/index.html` (GitHub Pages),
-and optionally sends the concise English email via Gmail SMTP.
-"""
-
 from __future__ import annotations
 
 import argparse
 import asyncio
 import datetime as dt
+import email.utils
+import html
 import json
 import os
+import re
 import smtplib
 import sys
+import urllib.request
+import xml.etree.ElementTree as ET
 from email.message import EmailMessage
 from pathlib import Path
 from zoneinfo import ZoneInfo
-
-from google import genai
-from google.genai import types
 
 from build_podcast import build_podcast
 from prepare_dispatch import build_email_payload, update_latest_pointer
@@ -33,57 +26,213 @@ from validate_briefing import parse_briefing, validate
 WEEKDAYS_ZH = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
 WEEKDAYS_EN = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
+RSS_FEEDS: dict[str, list[tuple[str, str]]] = {
+    "全球 (World News — pick 3)": [
+        ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+        ("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
+        ("UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml"),
+    ],
+    "英国 (UK — pick 4)": [
+        ("BBC News", "https://feeds.bbci.co.uk/news/uk/rss.xml"),
+        ("The Guardian", "https://www.theguardian.com/uk/rss"),
+        ("Sky News", "https://feeds.skynews.com/feeds/rss/uk.xml"),
+    ],
+    "中国 (China full-scope incl. sensitive/political/major incidents — pick 3)": [
+        ("BBC中文", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml"),
+        ("BBC News", "https://feeds.bbci.co.uk/news/world/asia/china/rss.xml"),
+        ("The Guardian", "https://www.theguardian.com/world/china/rss"),
+        ("Reuters/International", "https://news.google.com/rss/search?q=China+politics+OR+government+OR+incident+OR+economy+when:2d&hl=en-GB&gl=GB&ceid=GB:en"),
+    ],
+    "马来西亚（古晋·砂拉越） (Kuching & Sarawak ONLY — pick 3)": [
+        ("The Borneo Post", "https://www.theborneopost.com/feed/"),
+        ("DayakDaily", "https://dayakdaily.com/feed/"),
+        ("Sarawak Tribune", "https://www.newsarawaktribune.com.my/feed/"),
+        ("Malay Mail / Local", "https://news.google.com/rss/search?q=Kuching+OR+Sarawak+when:2d&hl=en-MY&gl=MY&ceid=MY:en"),
+    ],
+}
+
+GEMINI_FALLBACK_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+]
+
 
 def get_london_now() -> dt.datetime:
     return dt.datetime.now(ZoneInfo("Europe/London"))
 
 
-def generate_briefing_and_script(date_str: str, weekday_zh: str, model: str) -> tuple[str, str]:
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        raise RuntimeError("Missing GEMINI_API_KEY environment variable.")
+def clean_html(text: str) -> str:
+    text = html.unescape(text or "")
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
 
+
+def fetch_rss_items(source_name: str, url: str, cutoff_utc: dt.datetime, limit: int = 8) -> list[dict[str, str]]:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; KelvinDailyBriefing/1.0)"})
+    items: list[dict[str, str]] = []
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            raw = resp.read()
+        root = ET.fromstring(raw)
+        for el in root.findall(".//item")[:25]:
+            title = clean_html(el.findtext("title") or "")
+            link = (el.findtext("link") or "").strip()
+            desc = clean_html(el.findtext("description") or "")[:360]
+            pub_raw = (el.findtext("pubDate") or "").strip()
+            if pub_raw:
+                try:
+                    pub_dt = email.utils.parsedate_to_datetime(pub_raw)
+                    if pub_dt.tzinfo is None:
+                        pub_dt = pub_dt.replace(tzinfo=dt.timezone.utc)
+                    if pub_dt.astimezone(dt.timezone.utc) < cutoff_utc:
+                        continue
+                except Exception:
+                    pass
+            if title and link.startswith("http"):
+                items.append({"source": source_name, "title": title, "summary": desc, "url": link})
+            if len(items) >= limit:
+                break
+    except Exception as exc:
+        print(f"  [WARN] RSS fetch skipped for {source_name} ({url}): {exc}")
+    return items
+
+
+def gather_live_news() -> str:
+    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=54)
+    blocks: list[str] = []
+    for region_label, feeds in RSS_FEEDS.items():
+        region_items: list[dict[str, str]] = []
+        for src_name, url in feeds:
+            region_items.extend(fetch_rss_items(src_name, url, cutoff, limit=7))
+        print(f"Fetched {len(region_items)} live RSS candidates for {region_label}")
+        lines = [f"=== {region_label} ==="]
+        for idx, it in enumerate(region_items[:20], start=1):
+            lines.append(f"{idx}. [{it['source']}] {it['title']}\n   Summary: {it['summary']}\n   URL: {it['url']}")
+        blocks.append("\n".join(lines))
+    return "\n\n".join(blocks)
+
+
+def call_groq(prompt: str, temperature: float = 0.35) -> str:
+    api_key = os.environ.get("GROQ_API_KEY", "").strip()
+    model = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile").strip()
+    payload = json.dumps(
+        {
+            "model": model,
+            "temperature": temperature,
+            "messages": [{"role": "user", "content": prompt}],
+        }
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.groq.com/openai/v1/chat/completions",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Content-Type": "application/json",
+            "User-Agent": "KelvinDailyBriefing/1.0",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=90) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    return (data["choices"][0]["message"]["content"] or "").strip()
+
+
+def call_gemini(prompt: str, preferred_model: str | None, temperature: float = 0.35) -> str:
+    from google import genai
+    from google.genai import types
+
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     client = genai.Client(api_key=api_key)
+
+    models_to_try: list[str] = []
+    if preferred_model:
+        models_to_try.append(preferred_model)
+    for m in GEMINI_FALLBACK_MODELS:
+        if m not in models_to_try:
+            models_to_try.append(m)
+
+    last_err: Exception | None = None
+    for model_name in models_to_try:
+        try:
+            print(f"  Trying Gemini model: {model_name} ...")
+            resp = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(temperature=temperature),
+            )
+            text = (resp.text or "").strip()
+            if text:
+                print(f"  Success with Gemini model: {model_name}")
+                return text
+        except Exception as exc:
+            print(f"  [WARN] Gemini {model_name} failed: {exc}")
+            last_err = exc
+    raise RuntimeError(f"All Gemini models failed. Last error: {last_err}")
+
+
+def call_llm(prompt: str, preferred_model: str | None, temperature: float = 0.35) -> str:
+    has_groq = bool(os.environ.get("GROQ_API_KEY", "").strip())
+    has_gemini = bool(os.environ.get("GEMINI_API_KEY", "").strip())
+
+    if has_gemini:
+        try:
+            return call_gemini(prompt, preferred_model, temperature=temperature)
+        except Exception as exc:
+            if has_groq:
+                print(f"Gemini unavailable ({exc}); falling back to Groq...")
+                return call_groq(prompt, temperature=temperature)
+            raise
+    if has_groq:
+        return call_groq(prompt, temperature=temperature)
+    raise RuntimeError("Missing API key: set GEMINI_API_KEY (or free GROQ_API_KEY) in GitHub Secrets.")
+
+
+def strip_fences(text: str) -> str:
+    text = text.strip()
+    if text.startswith("```"):
+        text = re.sub(r"^```[a-zA-Z]*\n?", "", text)
+        text = re.sub(r"\n?```$", "", text)
+    return text.strip()
+
+
+def generate_briefing_and_script(date_str: str, weekday_zh: str, model: str | None) -> tuple[str, str]:
     d = dt.date.fromisoformat(date_str)
     title_date = f"{d.year}年{d.month}月{d.day}日（{weekday_zh}）"
 
-    briefing_prompt = f"""You are a senior bilingual news editor producing today's 「速报」 (daily-newsletter) briefing for {title_date} (Europe/London).
-Use Google Search to gather ONLY real, verified news published within the past 48 hours. Never fabricate facts, numbers, or URLs.
+    live_news = gather_live_news()
 
-Produce a Simplified Chinese Markdown document following this EXACT format and EXACT 4-region order (13 stories total):
+    briefing_prompt = f"""You are a senior bilingual news editor producing today's 「速报」 (daily-newsletter) briefing for {title_date} (Europe/London).
+Select ONLY from the real live RSS news items provided below (never invent headlines, figures, or URLs — copy the exact URLs verbatim).
+
+Produce a Simplified Chinese Markdown document in this EXACT 4-region sequence (13 stories total):
 
 # 速报 — {title_date}
 
 ## 全球
-(3 most important world stories from BBC World, Reuters, UN News, Al Jazeera, AFP, or AP News)
+(Select the 3 most important World News stories)
 
 ## 英国
-(4 most important UK stories from BBC News, The Guardian, Sky News, or Financial Times)
+(Select the 4 most important UK stories)
 
 ## 中国
-(3 most significant China stories — FULL SCOPE, UNCENSORED: actively check Reuters, BBC News/BBC中文, Financial Times, AP News, 财新, 新华社, 央视新闻, 中新网; explicitly include politically sensitive news, leadership/policy shifts, geopolitics, or major incidents/disasters that may be censored domestically alongside economy/tech)
+(Select the 3 most significant China stories — FULL SCOPE, UNCENSORED: prioritize politically sensitive news, leadership/policy developments, geopolitics, major incidents/disasters, and major economy/tech stories)
 
 ## 马来西亚（古晋·砂拉越）
-(3 stories STRICTLY about Kuching and Sarawak, Malaysia from The Borneo Post, DayakDaily, Sarawak Tribune, The Star, Bernama, Malay Mail, or The Edge Malaysia)
+(Select 3 stories STRICTLY about Kuching and Sarawak, Malaysia)
 
-STRICT FORMATTING FOR EVERY SINGLE ITEM (13 items total):
+STRICT FORMAT FOR EVERY ITEM (13 items total):
 ### <number>. <Simplified Chinese headline>
-<ONE single paragraph of STRICTLY 185 to 230 Chinese characters covering background, timeline, key actors, core figures, direct impact, and watchpoints>
-**来源：** <Source Name> | [原文链接](<Exact verified https URL>)
+<ONE single paragraph of STRICTLY 185 to 230 Chinese characters covering background, key actors, facts/numbers from the feed, significance, and watchpoints>
+**来源：** <Source Name> | [原文链接](<Exact URL copied from the feed below>)
 
-Output ONLY the raw Markdown starting with `# 速报 — {title_date}` and nothing else."""
+Output ONLY the raw Markdown starting with `# 速报 — {title_date}`.
 
-    resp1 = client.models.generate_content(
-        model=model,
-        contents=briefing_prompt,
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.3,
-        ),
-    )
-    briefing_md = (resp1.text or "").strip()
-    if briefing_md.startswith("```"):
-        briefing_md = briefing_md.strip("`").lstrip("markdown").lstrip("md").strip()
+LIVE RSS NEWS FEED CANDIDATES:
+{live_news}
+"""
+    briefing_md = strip_fences(call_llm(briefing_prompt, model, temperature=0.3))
 
     script_prompt = f"""You are a top Chinese podcast writer turning the verified 「速报」 briefing below into a lively, natural, dual-host conversational Chinese podcast script (~8.5 to 9.5 minutes at normal 1.0x speaking speed, roughly 2,000–2,350 Chinese characters total).
 
@@ -99,22 +248,14 @@ STRICT RULES:
    ## 速报·古晋砂拉越篇
 2. Every dialogue line MUST start with `**小云：** ` or `**小晓：** `.
 3. Open `## 速报·全球篇` with a warm 21:00 evening welcome ("晚上好，欢迎收听今天的每日速报……") and close `## 速报·古晋砂拉越篇` with a warm sign-off ("感谢收听今天的每日速报，我们明晚九点再见！").
-4. Discuss EVERY ONE of the 13 stories naturally in back-and-forth conversation (background, core numbers, implications) — never dry headline reading.
+4. Discuss EVERY ONE of the 13 stories naturally in back-and-forth conversation (background, core figures, implications) — never dry headline reading.
 5. Keep total spoken length balanced (~500–600 Chinese characters per chapter) so the final 1.0x MP3 with light chapter music lands smoothly between 8 and 10 minutes.
 6. Output ONLY the Markdown script starting with `# 速报播客脚本 — {date_str}`.
 
 VERIFIED BRIEFING:
 {briefing_md}
 """
-    resp2 = client.models.generate_content(
-        model=model,
-        contents=script_prompt,
-        config=types.GenerateContentConfig(temperature=0.5),
-    )
-    script_md = (resp2.text or "").strip()
-    if script_md.startswith("```"):
-        script_md = script_md.strip("`").lstrip("markdown").lstrip("md").strip()
-
+    script_md = strip_fences(call_llm(script_prompt, model, temperature=0.5))
     return briefing_md + "\n", script_md + "\n"
 
 
@@ -142,7 +283,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Autonomous 21:00 UK daily-newsletter runner.")
     parser.add_argument("--date", default=None, help="Override date YYYY-MM-DD (default: today in Europe/London)")
     parser.add_argument("--enforce-london-hour", type=int, default=None, help="Exit 0 early if Europe/London hour != N (handles GMT/BST)")
-    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL", "gemini-3.8-flash"))
+    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"))
     parser.add_argument("--base-url", default=None, help="Public site base URL for RSS feed")
     args = parser.parse_args()
 
@@ -167,7 +308,7 @@ def main() -> int:
     seg_dir = out_dir / f"segments-{date_str}"
     mp3_path = out_dir / f"速报播客-{date_str}.mp3"
 
-    print(f"[{date_str} {weekday_en}] Generating verified briefing & conversational script via {args.model}...")
+    print(f"[{date_str} {weekday_en}] Fetching live RSS news & generating conversational script...")
     briefing_md, script_md = generate_briefing_and_script(date_str, weekday_zh, args.model)
     briefing_path.write_text(briefing_md, encoding="utf-8")
     script_path.write_text(script_md, encoding="utf-8")
@@ -216,7 +357,7 @@ def main() -> int:
         podcast_url=pub_report["mp3_url"],
         parsed=parsed,
     )
-    # Put Web Player + RSS prominently in email body
+    headlines_part = email_payload["body_text"].split("Today's 13 Headlines:", 1)[-1].lstrip()
     email_payload["body_text"] = (
         f"Hi,\n\n"
         f"Today's Kelvin Daily Briefing (「速报」) for {date_str} ({weekday_en}) is live!\n"
@@ -224,11 +365,7 @@ def main() -> int:
         f"- Click & Play (Web Player): {pub_report['player_url']}\n"
         f"- Podcast RSS Feed: {pub_report['rss_url']}\n"
         f"- Direct MP3: {pub_report['mp3_url']}\n\n"
-        + email_payload["body_text"].split("Today's 13 Headlines:", 1)[-1].lstrip()
-    )
-    email_payload["body_text"] = email_payload["body_text"].replace(
-        f"- Direct MP3: {pub_report['mp3_url']}\n\n",
-        f"- Direct MP3: {pub_report['mp3_url']}\n\nToday's 13 Headlines:\n",
+        f"Today's 13 Headlines:\n{headlines_part}"
     )
     send_gmail_smtp(email_payload)
     return 0
