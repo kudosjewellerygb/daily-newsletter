@@ -1,0 +1,149 @@
+{
+  "pipeline": {
+    "name": "daily-newsletter",
+    "display_name": "Daily 「速报」 Four-Region Conversational News Podcast Pipeline (World → UK → China → Kuching)",
+    "timezone": "Europe/London",
+    "generate_cron": "0 21 * * *",
+    "reminder_cron": "0 23 * * *",
+    "freshness_hours": 48,
+    "deliver_google_doc": false,
+    "deliver_mp3_only": true,
+    "allow_delete_old_files": false,
+    "create_task_reminders": false
+  },
+  "regions": [
+    {
+      "key": "global",
+      "heading": "全球",
+      "segment_title": "速报·全球篇",
+      "quota": 3,
+      "sources": [
+        "BBC World",
+        "Reuters",
+        "UN News",
+        "Al Jazeera",
+        "AFP",
+        "AP News"
+      ]
+    },
+    {
+      "key": "uk",
+      "heading": "英国",
+      "segment_title": "速报·英国篇",
+      "quota": 4,
+      "sources": [
+        "BBC News",
+        "The Guardian",
+        "Guardian",
+        "Sky News",
+        "Financial Times",
+        "FT"
+      ]
+    },
+    {
+      "key": "cn",
+      "heading": "中国",
+      "segment_title": "速报·中国篇",
+      "quota": 3,
+      "sources": [
+        "Reuters",
+        "BBC News",
+        "BBC中文",
+        "Financial Times",
+        "FT",
+        "AP News",
+        "财新",
+        "财新网",
+        "新华社",
+        "新华网",
+        "央视新闻",
+        "中国新闻网",
+        "中新网"
+      ],
+      "non_political_only": false,
+      "include_sensitive_uncensored": true,
+      "topics": [
+        "politics",
+        "leadership",
+        "sensitive_or_censored_news",
+        "strategy",
+        "diplomacy",
+        "major_incidents",
+        "disasters",
+        "social_unrest_and_rights",
+        "economy",
+        "tech",
+        "energy",
+        "society"
+      ]
+    },
+    {
+      "key": "my",
+      "heading": "马来西亚",
+      "accepted_headings": [
+        "马来西亚",
+        "古晋",
+        "古晋·砂拉越",
+        "马来西亚（古晋·砂拉越）",
+        "马来西亚（古晋）"
+      ],
+      "segment_title": "速报·古晋砂拉越篇",
+      "focus_scope": "Kuching & Sarawak, Malaysia only",
+      "quota": 3,
+      "sources": [
+        "The Borneo Post",
+        "DayakDaily",
+        "Sarawak Tribune",
+        "New Sarawak Tribune",
+        "The Star",
+        "Bernama",
+        "Malay Mail",
+        "The Edge",
+        "The Edge Malaysia"
+      ]
+    }
+  ],
+  "summary_constraints": {
+    "min_chars": 180,
+    "max_chars": 240,
+    "target_chars": 200
+  },
+  "china_blocked_terms": [],
+  "podcast": {
+    "format": "mp3",
+    "style": "dual-host conversational Chinese",
+    "speed": 1.0,
+    "light_music": true,
+    "chapter_start_end_music": true,
+    "ffmpeg_codec": "libmp3lame",
+    "ffmpeg_qscale": 3,
+    "segment_order": [
+      "global",
+      "uk",
+      "cn",
+      "my"
+    ],
+    "segment_target_sec_min": 110,
+    "segment_target_sec_max": 140,
+    "total_target_sec_min": 480,
+    "total_target_sec_max": 600,
+    "duration_tolerance_ratio": 0.05
+  },
+  "delivery": {
+    "email_to": "kelvinbongcn100@gmail.com",
+    "latest_pointer_file": "daily-headlines-latest.txt",
+    "push_key_prefix": "速报-",
+    "reminder_key_prefix": "headlines-reminder-"
+  },
+  "podcast_site": {
+    "title": "Kelvin Daily Briefing",
+    "subtitle": "每日速报 · World, UK, China & Kuching Conversational News Podcast",
+    "description": "Daily 21:00 UK conversational Chinese news briefing covering 13 verified stories in fixed order: World News (3), UK (4), China full-scope (3), and Kuching, Sarawak / Malaysia (3).",
+    "author": "Kelvin Daily Briefing",
+    "email": "kelvinbongcn100@gmail.com",
+    "language": "zh-cn",
+    "category": "News",
+    "subcategory": "Daily News",
+    "base_url": "https://kudosjewellerygb.github.io/daily-newsletter"
+  }
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kelvin Daily Briefing — 每日速报播客</title>
+  <link rel="alternate" type="application/rss+xml" title="Kelvin Daily Briefing" href="./feed.xml" />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111b2e;
+      --surface-2: #17233a;
+      --border: rgba(148, 163, 184, 0.18);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.15);
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "PingFang SC", "Noto Sans SC", sans-serif;
+      background: radial-gradient(circle at 80% 0%, rgba(56, 189, 248, 0.12), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 20px 50px rgba(2, 6, 23, 0.45);
+    }
+    .hero { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+    .cover {
+      width: 112px; height: 112px; border-radius: 16px;
+      object-fit: cover; border: 1px solid var(--border); flex-shrink: 0;
+    }
+    .hero-meta { flex: 1; min-width: 220px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12px; font-weight: 600; color: var(--accent);
+      background: var(--accent-soft); padding: 4px 10px; border-radius: 999px;
+      margin-bottom: 8px;
+    }
+    h1 { margin: 0 0 4px; font-size: 22px; font-weight: 750; letter-spacing: -0.01em; }
+    .sub { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .rss-row { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+    .btn {
+      appearance: none; border: 1px solid var(--border); background: var(--surface-2);
+      color: var(--text); padding: 8px 14px; border-radius: 10px; font-size: 13px;
+      font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+      transition: transform 0.12s ease, border-color 0.12s ease, background 0.12s ease;
+    }
+    .btn:hover { border-color: var(--accent); background: rgba(56, 189, 248, 0.12); }
+    .btn-primary { background: var(--accent); color: #082f49; border-color: transparent; }
+    .btn-primary:hover { background: #7dd3fc; color: #082f49; }
+
+    .player { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--border); }
+    .ep-title { font-size: 17px; font-weight: 700; margin: 0 0 12px; }
+    .controls { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .play-btn {
+      width: 52px; height: 52px; border-radius: 50%; border: none;
+      background: var(--accent); color: #082f49; font-size: 20px; font-weight: 800;
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .play-btn:hover { background: #7dd3fc; }
+    .seek-wrap { flex: 1; min-width: 180px; }
+    input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+    .time-row { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+    .chapters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 14px; }
+    .ch-btn {
+      text-align: left; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+      cursor: pointer; transition: border-color 0.15s, background 0.15s;
+    }
+    .ch-btn.active { border-color: var(--accent); background: var(--accent-soft); }
+    .ch-name { font-size: 13.5px; font-weight: 650; display: block; }
+    .ch-time { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+    .section-title { font-size: 14px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.05em; margin: 26px 0 10px; }
+    .region-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px 16px; margin-bottom: 12px;
+    }
+    .region-head { font-size: 15px; font-weight: 700; margin: 0 0 8px; display: flex; justify-content: space-between; align-items: center; }
+    .story-list { margin: 0; padding-left: 18px; }
+    .story-list li { margin-bottom: 8px; font-size: 14px; }
+    .story-src { font-size: 12px; color: var(--muted); margin-left: 6px; text-decoration: none; }
+    .story-src:hover { color: var(--accent); text-decoration: underline; }
+
+    .archive { display: flex; gap: 8px; flex-wrap: wrap; }
+    .ep-chip {
+      padding: 7px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13px; cursor: pointer;
+    }
+    .ep-chip.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 650; }
+    .toast { font-size: 12.5px; color: #34d399; margin-left: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="hero">
+        <img class="cover" src="./cover.jpg" alt="Kelvin Daily Briefing" />
+        <div class="hero-meta">
+          <div class="badge">● Daily 21:00 UK · 1.0x Conversational Podcast</div>
+          <h1>Kelvin Daily Briefing</h1>
+          <p class="sub">每日速报 · World News → UK → China → Kuching (Sarawak)</p>
+          <div class="rss-row">
+            <button id="copyRssBtn" class="btn btn-primary" type="button">Copy RSS Feed URL</button>
+            <a class="btn" href="./feed.xml" target="_blank" rel="noopener">Open feed.xml</a>
+            <span id="toast" class="toast"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="player">
+        <div id="epTitle" class="ep-title">Loading latest briefing…</div>
+        <div class="controls">
+          <button id="playBtn" class="play-btn" type="button" aria-label="Play / Pause">▶</button>
+          <button id="backBtn" class="btn" type="button">-15s</button>
+          <button id="fwdBtn" class="btn" type="button">+15s</button>
+          <button id="speedBtn" class="btn" type="button">1.0x</button>
+          <div class="seek-wrap">
+            <input id="seekBar" type="range" min="0" max="100" value="0" step="0.5" />
+            <div class="time-row">
+              <span id="curTime">00:00</span>
+              <span id="durTime">00:00</span>
+            </div>
+          </div>
+        </div>
+        <div id="chapters" class="chapters"></div>
+        <audio id="audio" preload="metadata"></audio>
+      </div>
+    </div>
+
+    <div class="section-title">Episodes</div>
+    <div id="archive" class="archive"></div>
+
+    <div class="section-title">Today's 13 Stories &amp; Sources</div>
+    <div id="stories"></div>
+  </div>
+
+  <script>
+    (async () => {
+      const CHAPTER_LABELS = [
+        ['global', '🌍 World News · 全球'],
+        ['uk', '🇬🇧 UK · 英国'],
+        ['cn', '🇨🇳 China · 中国'],
+        ['my', '🇲🇾 Kuching · 古晋'],
+      ];
+      const SPEEDS = [1.0, 1.15, 1.25, 1.5, 0.9];
+      let speedIdx = 0;
+      let episodes = [];
+      let currentEp = null;
+
+      const audio = document.getElementById('audio');
+      const playBtn = document.getElementById('playBtn');
+      const seekBar = document.getElementById('seekBar');
+      const curTime = document.getElementById('curTime');
+      const durTime = document.getElementById('durTime');
+      const speedBtn = document.getElementById('speedBtn');
+
+      const fmt = (s) => {
+        const t = Math.max(0, Math.floor(s || 0));
+        return String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0');
+      };
+
+      document.getElementById('copyRssBtn').addEventListener('click', async () => {
+        const rssUrl = new URL('./feed.xml', window.location.href).href;
+        try {
+          await navigator.clipboard.writeText(rssUrl);
+          document.getElementById('toast').textContent = 'RSS URL copied!';
+          setTimeout(() => (document.getElementById('toast').textContent = ''), 2500);
+        } catch {
+          window.prompt('Copy this RSS URL:', rssUrl);
+        }
+      });
+
+      function loadEpisode(ep, autoplay = false) {
+        currentEp = ep;
+        document.getElementById('epTitle').textContent = `${ep.title} (${fmt(ep.duration_sec)})`;
+        audio.src = `./episodes/${ep.mp3_filename}`;
+        audio.playbackRate = SPEEDS[speedIdx];
+        durTime.textContent = fmt(ep.duration_sec);
+        curTime.textContent = '00:00';
+        seekBar.value = 0;
+        playBtn.textContent = '▶';
+
+        // Render chapter jump buttons
+        const chWrap = document.getElementById('chapters');
+        chWrap.innerHTML = '';
+        const starts = ep.chapter_starts_sec || {};
+        CHAPTER_LABELS.forEach(([key, label]) => {
+          if (starts[key] === undefined) return;
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = 'ch-btn';
+          b.dataset.key = key;
+          b.dataset.start = starts[key];
+          b.innerHTML = `<span class="ch-name">${label}</span><span class="ch-time">${fmt(starts[key])}</span>`;
+          b.addEventListener('click', () => {
+            audio.currentTime = starts[key];
+            audio.play().catch(() => {});
+          });
+          chWrap.appendChild(b);
+        });
+
+        // Render archive active state
+        document.querySelectorAll('.ep-chip').forEach((c) => {
+          c.classList.toggle('active', c.dataset.date === ep.date);
+        });
+
+        // Render stories
+        const storiesEl = document.getElementById('stories');
+        storiesEl.innerHTML = '';
+        (ep.sections || []).forEach((sec) => {
+          const box = document.createElement('div');
+          box.className = 'region-card';
+          const itemsHtml = (sec.items || []).map((it) => {
+            const link = it.source_url
+              ? `<a class="story-src" href="${it.source_url}" target="_blank" rel="noopener">[${it.source_media || 'Source'} ↗]</a>`
+              : '';
+            return `<li>${it.headline}${link}</li>`;
+          }).join('');
+          box.innerHTML = `<div class="region-head"><span>${sec.heading}</span></div><ol class="story-list">${itemsHtml}</ol>`;
+          storiesEl.appendChild(box);
+        });
+
+        if ('mediaSession' in navigator) {
+          navigator.mediaSession.metadata = new MediaMetadata({
+            title: ep.title,
+            artist: 'Kelvin Daily Briefing',
+            album: '每日速报 Daily Newsletter',
+            artwork: [{ src: new URL('./cover.jpg', window.location.href).href, sizes: '1400x1400', type: 'image/jpeg' }],
+          });
+        }
+        if (autoplay) audio.play().catch(() => {});
+      }
+
+      playBtn.addEventListener('click', () => {
+        if (audio.paused) audio.play().catch(() => {});
+        else audio.pause();
+      });
+      document.getElementById('backBtn').addEventListener('click', () => {
+        audio.currentTime = Math.max(0, audio.currentTime - 15);
+      });
+      document.getElementById('fwdBtn').addEventListener('click', () => {
+        audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 15);
+      });
+      speedBtn.addEventListener('click', () => {
+        speedIdx = (speedIdx + 1) % SPEEDS.length;
+        audio.playbackRate = SPEEDS[speedIdx];
+        speedBtn.textContent = SPEEDS[speedIdx].toFixed(2).replace(/0$/, '') + 'x';
+      });
+
+      audio.addEventListener('play', () => (playBtn.textContent = '⏸'));
+      audio.addEventListener('pause', () => (playBtn.textContent = '▶'));
+      audio.addEventListener('loadedmetadata', () => {
+        if (audio.duration && isFinite(audio.duration)) {
+          seekBar.max = audio.duration;
+          durTime.textContent = fmt(audio.duration);
+        }
+      });
+      audio.addEventListener('timeupdate', () => {
+        curTime.textContent = fmt(audio.currentTime);
+        if (audio.duration && isFinite(audio.duration)) {
+          seekBar.max = audio.duration;
+          seekBar.value = audio.currentTime;
+        }
+        // Highlight current chapter
+        const btns = Array.from(document.querySelectorAll('.ch-btn'));
+        let activeBtn = btns[0];
+        for (const b of btns) {
+          if (audio.currentTime >= parseFloat(b.dataset.start)) activeBtn = b;
+        }
+        btns.forEach((b) => b.classList.toggle('active', b === activeBtn));
+      });
+      seekBar.addEventListener('input', () => {
+        audio.currentTime = parseFloat(seekBar.value);
+      });
+
+      const res = await fetch('./episodes.json', { cache: 'no-store' });
+      episodes = await res.json();
+      const archiveEl = document.getElementById('archive');
+      episodes.forEach((ep) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'ep-chip';
+        chip.dataset.date = ep.date;
+        chip.textContent = `${ep.date} (${ep.weekday_en.slice(0, 3)})`;
+        chip.addEventListener('click', () => loadEpisode(ep, false));
+        archiveEl.appendChild(chip);
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const requested = params.get('ep');
+      const initial = episodes.find((e) => e.date === requested) || episodes[0];
+      if (initial) loadEpisode(initial, false);
+    })();
+  </script>
+</body>
+</html>
