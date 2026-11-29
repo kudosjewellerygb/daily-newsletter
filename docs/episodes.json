@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-11-29",
+    "weekday_en": "Sunday",
+    "weekday_zh": "星期日",
+    "title": "速报 2026-11-29 (Sunday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-11-29.mp3",
+    "file_size_bytes": 4574996,
+    "duration_sec": 544.17,
+    "pub_date_rfc2822": "Sun, 29 Nov 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 162.41,
+      "cn": 291.54,
+      "my": 410.13
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "以色列领导层对立持续，内塔尼亚胡与埃森科特会晤未达成联合政府协议",
+            "source_media": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+          },
+          {
+            "headline": "瑞士公投通过放宽严格武器出口管制，引发中立国原则争议与安全担忧",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "巴基斯坦西南部俾路支省发生惨剧，武装分子伏击杀害11名煤矿工人",
+            "source_media": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国就业与养老金部遭遇网络攻击导致系统大规模瘫痪，增派人手全力抢修",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122"
+          },
+          {
+            "headline": "英国教育大臣宣布重大课程重组，新增防范网络诈骗与人工智能课程",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/students-will-be-taught-about-financial-scams-and-ai-in-major-curriculum-overhaul-13617855"
+          },
+          {
+            "headline": "英国气象局发布恶劣天气黄色预警，多地将面临强降雨与洪水灾害威胁",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/new-weather-warning-issued-as-parts-of-uk-face-heavy-rain-and-possible-floods-13617456"
+          },
+          {
+            "headline": "英国首相府暂时搁置剥夺曼德尔森勋爵贵族头衔计划，引发政治各方揣测",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "台湾“九合一”地方选举尘埃落定：蒋万安成功连任台北市长，绿营扩大基层版图",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "国际社会持续关注中国大国外交与软实力崛起，异议人士称声音遭边缘化",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国国会众议院情报委员会聚焦英伟达芯片流向，将就涉华关键问题质询黄仁勋",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越第13届州选火热开打：阿邦佐哈里放眼GPS拿下至少80席超越上届辉煌",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/80-seats-would-be-good-enough-abang-jo-hopes-to-better-gps-76-seat-tally-in-2021/"
+          },
+          {
+            "headline": "砂拉越公正党发表强硬声明，正式否认曾下达指示要求党员支持行动党及PBDS",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/pkr-sarawak-denies-directive-for-members-to-back-dap-pbds/"
+          },
+          {
+            "headline": "美里遭遇严重暴雨侵袭引发水灾，六长屋及多所学校受灾所幸无人员疏散",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/six-longhouses-school-preschool-two-churches-hit-by-floods-in-miri-no-evacuations-reported/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "weekday_en": "Saturday",
     "weekday_zh": "星期六",
