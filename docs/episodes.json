@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-11-30",
+    "weekday_en": "Monday",
+    "weekday_zh": "星期一",
+    "title": "速报 2026-11-30 (Monday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-11-30.mp3",
+    "file_size_bytes": 4843892,
+    "duration_sec": 575.31,
+    "pub_date_rfc2822": "Mon, 30 Nov 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 154.59,
+      "cn": 319.03,
+      "my": 442.75
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "西班牙大选后右翼联盟寻求组阁",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "九国签署全球首个防务银行宪章",
+            "source_media": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+          },
+          {
+            "headline": "黎巴嫩逮捕涉化武前叙利亚将军",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "首相伯恩罕警告人工智能逼近临界点",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "两男子对威廉王储乡村宅邸盗窃案认罪",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "泰晤士水务债权人大幅加码重组资金",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/thames-water-creditors-hike-superfine-in-bid-for-government-backing-13618555"
+          },
+          {
+            "headline": "陆军阿贾克斯装甲车项目再注资逾两百亿",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "朝鲜最高领导人金正恩将对中国进行国事访问",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "高盛预测2027年中国GDP受出口支撑将增4.5%",
+            "source_media": "Reuters/International",
+            "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdE04NS0yMDFySlNwZDRFLXpBRVJTZlg2d1BzYjhGbFF5ZXJTMzJObzJ5eGdIbUFhNlctQWM2dm9PNE5ROWpEcUI3b2NIeGJIV2VoN1REbXZLTk9BdjJSbXlDSnF3cFBTZ3p3SHcyb1cxbW8zQVM4VW5nR3pvQ29FYjM3VGUtbmRHV3BzUEZvNnc3N1FJTkVva3NqalliMFhka0E?oc=5"
+          },
+          {
+            "headline": "澳门资深民主派人士区锦新被判刑引发欧盟谴责",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越政党联盟部署无争议州议员支援选战",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/gps-to-deploy-uncontested-assemblymen-to-campaign-in-53-contested-seats/"
+          },
+          {
+            "headline": "古晋市中心叶波道发生骚乱警方迅速逮捕两本地男子",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/two-men-arrested-over-incident-at-jalan-lebuh-wayang-in-kuching/"
+          },
+          {
+            "headline": "古晋发生校园斧头袭击事件一名教师受伤",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pTlVPTFJmeW9KYWVoOHBtRGdWeV9CSDZNemw3RllsMUQyV3dqaEdxTmpYMUY0c0lFakl0SkMyZWJzUk45Ym5WUlRlZWtaSFBFdTZvUTY0SWZzajBiZXc?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "weekday_en": "Sunday",
     "weekday_zh": "星期日",
