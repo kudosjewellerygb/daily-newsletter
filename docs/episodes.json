@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-01",
+    "weekday_en": "Tuesday",
+    "weekday_zh": "星期二",
+    "title": "速报 2026-12-01 (Tuesday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-01.mp3",
+    "file_size_bytes": 4808636,
+    "duration_sec": 566.09,
+    "pub_date_rfc2822": "Tue, 01 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 160.49,
+      "cn": 302.82,
+      "my": 429.59
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "辉达执行长黄仁勳赴国会闭门听证否认泄密",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "朝鲜领导人金正恩抵京开启对华国事访问",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "以色列极端分子焚烧约旦河西岸教堂遭谴责",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国电影界泰斗迈克尔·凯恩爵士逝世享年93岁",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国驻乌克兰基辅大使馆官邸遭俄军袭击波及",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英格兰及威尔士遭遇狂风暴雨袭击引发严重洪涝",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国折扣零售巨头Poundstretcher面临出售",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "朝鲜最高领导人金正恩访问北京并与习近平会谈",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "黄仁勳因涉中国间谍及保密争议赴美国会质询",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "香港油麻地仓库突发大火引发消防安全严查",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "美里监狱官与古晋货运员工涉利用军方资产走私毒品被捕",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/miri-prison-officer-kuching-freight-forwarding-company-staff-held-in-drug-smuggling-case-using-rmaf-assets/"
+          },
+          {
+            "headline": "砂拉越副总理促选民在林邦联邦领土争议中理性评估宣言",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/deputy-premier-urges-voters-to-weigh-manifestos-amid-limbang-federal-territory-proposal/"
+          },
+          {
+            "headline": "砂消费者协会促银行解释信用卡额度未经授权遭篡改事件",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/bank-urged-to-explain-unauthorised-credit-card-limit-change-after-customer-loses-over-rm30000/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "weekday_en": "Monday",
     "weekday_zh": "星期一",
