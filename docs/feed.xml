@@ -5,7 +5,7 @@
     <link>https://kudosjewellerygb.github.io/daily-newsletter/</link>
     <language>zh-cn</language>
     <description>Daily 21:00 UK conversational Chinese news briefing covering 13 verified stories in fixed order: World News (3), UK (4), China full-scope (3), and Kuching, Sarawak / Malaysia (3).</description>
-    <lastBuildDate>Tue, 01 Dec 2026 21:50:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:50:53 +0000</lastBuildDate>
     <atom:link href="https://kudosjewellerygb.github.io/daily-newsletter/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Kelvin Daily Briefing</itunes:author>
     <itunes:subtitle>每日速报 · World, UK, China &amp; Kuching Conversational News Podcast</itunes:subtitle>
@@ -25,6 +25,43 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>速报 2026-12-02 (Wednesday) — World, UK, China &amp; Kuching</title>
+      <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-12-02</link>
+      <guid isPermaLink="false">kelvin-daily-briefing-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Daily 4-region Chinese news podcast (2026-12-02, Wednesday) — World, UK, China &amp; Kuching.
+
+Chapters:
+00:00 全球 · World News
+01:55 英国 · UK
+03:46 中国 · China
+05:31 古晋·砂拉越 · Kuching
+
+Headlines:
+[全球]
+1. 卢比奥警告乌克兰战争有蔓延至北约领土及全球风险
+2. 乌克兰多地遭俄军猛烈空袭造成25人死亡并波及德国驻基辅使馆
+3. 开普敦殡仪馆发现122具遗体引发南非警方全面欺诈调查
+[英国]
+1. 英国内阁就被推迟至明年的罗斯班克油田开发项目展开激烈争论
+2. 英国首相与保守党领袖巴德诺赫在首相问答环节就学校改革激烈交锋
+3. 英国反恐警察在赫特福德郡逮捕两名涉嫌协助伊朗情报人员的嫌疑人
+4. 人工智能大臣提醒英国民众开设第二银行账户以防范重大网络瘫痪
+[中国]
+1. 朝鲜最高领导人金正恩对中国进行国事访问并同习近平举行双边会谈
+2. 美国国防部声称中国近期成功测试可直接摧毁卫星的新型太空武器
+3. 英伟达CEO黄仁勳就芯片出口及敏感信息质询赴美国会接受严峻听证
+[马来西亚（古晋·砂拉越）]
+1. 砂拉越总理阿邦佐哈里驳回反对党对私人飞机租赁案的翻炒攻击
+2. 砂拉越恒翼航空澄清猎鹰飞机租赁并指普华永道报告与指控无关
+3. 阿邦佐哈里强调持续强化技职教育以培育砂拉越未来产业转型人才</description>
+      <enclosure url="https://kudosjewellerygb.github.io/daily-newsletter/episodes/subao-2026-12-02.mp3" length="3727940" type="audio/mpeg" />
+      <itunes:duration>07:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://kudosjewellerygb.github.io/daily-newsletter/cover.jpg" />
+    </item>
     <item>
       <title>速报 2026-12-01 (Tuesday) — World, UK, China &amp; Kuching</title>
       <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-12-01</link>

@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-02",
+    "weekday_en": "Wednesday",
+    "weekday_zh": "星期三",
+    "title": "速报 2026-12-02 (Wednesday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-02.mp3",
+    "file_size_bytes": 3727940,
+    "duration_sec": 436.39,
+    "pub_date_rfc2822": "Wed, 02 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 114.8,
+      "cn": 226.47,
+      "my": 330.87
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "卢比奥警告乌克兰战争有蔓延至北约领土及全球风险",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "乌克兰多地遭俄军猛烈空袭造成25人死亡并波及德国驻基辅使馆",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "开普敦殡仪馆发现122具遗体引发南非警方全面欺诈调查",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国内阁就被推迟至明年的罗斯班克油田开发项目展开激烈争论",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国首相与保守党领袖巴德诺赫在首相问答环节就学校改革激烈交锋",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国反恐警察在赫特福德郡逮捕两名涉嫌协助伊朗情报人员的嫌疑人",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c3x29pkel15do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "人工智能大臣提醒英国民众开设第二银行账户以防范重大网络瘫痪",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "朝鲜最高领导人金正恩对中国进行国事访问并同习近平举行双边会谈",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国国防部声称中国近期成功测试可直接摧毁卫星的新型太空武器",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英伟达CEO黄仁勳就芯片出口及敏感信息质询赴美国会接受严峻听证",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越总理阿邦佐哈里驳回反对党对私人飞机租赁案的翻炒攻击",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/judge-for-yourselves-premier-says-opposition-keeps-bringing-up-trivial-recycled-issues/"
+          },
+          {
+            "headline": "砂拉越恒翼航空澄清猎鹰飞机租赁并指普华永道报告与指控无关",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/hornbill-skyways-sets-record-straight-on-falcon-aircraft-lease-says-pwc-report-unrelated/"
+          },
+          {
+            "headline": "阿邦佐哈里强调持续强化技职教育以培育砂拉越未来产业转型人才",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/premier-strengthen-tvet-to-develop-skilled-workforce-for-sarawaks-future-industries/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "weekday_en": "Tuesday",
     "weekday_zh": "星期二",
