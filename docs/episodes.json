@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-04",
+    "weekday_en": "Friday",
+    "weekday_zh": "星期五",
+    "title": "速报 2026-12-04 (Friday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-04.mp3",
+    "file_size_bytes": 4939340,
+    "duration_sec": 591.55,
+    "pub_date_rfc2822": "Fri, 04 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 167.73,
+      "cn": 328.05,
+      "my": 456.69
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "俄罗斯核中心发生爆炸事故造成五人死亡",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "特朗普力挺黄仁勋并称芯片为全球最强武器",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国前总统国家安全顾问博尔顿因涉密文件获刑",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "男子模仿美剧《嗜血法师》谋杀24岁女子被判终身监禁",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国财政大臣证实推进12亿英镑矿工养老金转移计划",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国国家养老金与儿童抚养服务网站遭受网络攻击后恢复",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英吉利海峡小型船只偷渡发生悲剧致一名儿童不幸身亡",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "香港名媛蔡天鳳烹屍命案：前夫家三名被告謀殺罪成判囚終生",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "香港知名政治人物黄之锋就勾结外国势力十年重刑正式提出上诉",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "中国拟议出台新规严格限制人类与机器人建立过度情感关系",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "古晋圣彼得教堂圣诞村开幕并举办社区晚宴关怀弱势儿童",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/st-peters-christmas-village-hosts-community-dinners/"
+          },
+          {
+            "headline": "伦迪海岸发生悲剧：一名14岁少年在海滩不幸溺水身亡",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/14yo-boy-drowns-at-pantai-abang-amin-in-lundu/"
+          },
+          {
+            "headline": "砂拉越政坛法律攻防：DAP张健仁将全力抗衡州政府启动藐视法庭程序",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/daps-chong-chieng-jen-to-oppose-sarawak-govt-bid-to-initiate-contempt-proceedings/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "weekday_en": "Thursday",
     "weekday_zh": "星期四",
