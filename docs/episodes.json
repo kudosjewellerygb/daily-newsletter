@@ -1,5 +1,173 @@
 [
   {
+    "date": "2026-12-05",
+    "weekday_en": "Saturday",
+    "weekday_zh": "星期六",
+    "title": "速报 2026-12-05 (Saturday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-05.mp3",
+    "file_size_bytes": 3843308,
+    "duration_sec": 461.27,
+    "pub_date_rfc2822": "Sat, 05 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 107.58,
+      "cn": 236.55,
+      "my": 342.49
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "美国军队在胡德堡执行自1961年以来的首次行刑",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** BBC World | [原文链接](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "美军战机霍尔木兹海峡坠毁飞行员获救",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** BBC World | [原文链接](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "巴基斯坦矿区遭武装分子袭击造成八人死亡",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** BBC World | [原文链接](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英吉利海峡发生小船事故导致儿童难民不幸身亡",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** Sky News | [原文链接](https://news.sky.com/story/child-migrant-dies-after-incident-on-small-boat-in-english-channel-13620003)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "英军情六处负责人警告世界面临前所未有危险",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** Sky News | [原文链接](https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "赫尔与东约克郡市长宣布退出改革党并将独立任职",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** Sky News | [原文链接](https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "涉及七名患者死亡的心胸外科医生遭到NHS解雇",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** BBC News | [原文链接](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "福建高速公路隧道发生严重货车起火事故致二十六人遇难",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** The Guardian | [原文链接](https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "消息称中国拟出台新规限制人类与机器人过度情感陪伴",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** BBC中文 | [原文链接](https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "黄仁勳在美参议院听证会上承认AI晶片被走私至中国",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** BBC中文 | [原文链接](https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss)",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "教师在古晋学校遭砍伤事件一名十六岁学生被扣留",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** Malay Mail / Local | [原文链接](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pTlVPTFJmeW9KYWVoOHBtRGdWeV9CSDZNemw3RllsMUQyV3dqaEdxTmpYMUY0c0lFakl0SkMyZWJzUk45Ym5WUlRlZWtaSFBFdTZvUTY0SWZzajBiZXc?oc=5)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "数千民众聚集古晋市中心参与色彩缤纷年度圣诞游行",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** Malay Mail / Local | [原文链接](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMURvRXI0LWt1Y1RaQTV6VVBiUGpPTU1VLXFGMllNNWU1MmE5VjdSQ1NnTjl2ZUR0bzNwd21qQVdJeHRBVUExXzF5dzdUaTF5Z0pjUkpETGhpWUYtczNFRWFIeFBFNjY5cllFelRoczgyVnRBb1FUc1hROGk0TGJDOC1VX3NUM21jd2hudHBYTmpLOTlRNTY5RXl3eXR4WEVKRFFVbVMzMFMtB05KdXd5Y29POFFPcjZkOVF6QlI0d2dJWENtM1BMTA?oc=5)",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "净选盟砂拉越分会警告长屋头人不得为政党助选",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "**来源：** DayakDaily | [原文链接](https://dayakdaily.com/bersih-sarawak-tuai-rumah-headmen-must-not-campaign-for-political-parties/)",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "weekday_en": "Friday",
     "weekday_zh": "星期五",
