@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-07",
+    "weekday_en": "Monday",
+    "weekday_zh": "星期一",
+    "title": "速报 2026-12-07 (Monday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-07.mp3",
+    "file_size_bytes": 5226164,
+    "duration_sec": 620.07,
+    "pub_date_rfc2822": "Mon, 07 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 177.49,
+      "cn": 346.28,
+      "my": 481.68
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "以色列政坛变天危机：艾森科特密谋组阁挑战内塔尼亚胡",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "辉煌圣母院重焕新生：巴黎地标揭幕全新彩色玻璃窗",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "联合国大会压倒性决议：坚决力挺近东救济工程处并施压以色列",
+            "source_media": "UN News",
+            "source_url": "https://news.un.org/feed/view/en/story/2026/12/1168950"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "乌克兰危机深化：泽连斯基会晤英国首相并历史性拜会威廉王子",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "彻底整顿医疗沉疴：英国政府下令两年内全面根除走廊医疗现象",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6808m5exr8eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英超震撼弹后续：独立监管机构对曼城高管启动正式适宜性评估",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/manchester-city-executives-to-face-suitability-assessments-after-guilty-verdict-over-premier-league-charges-13621193"
+          },
+          {
+            "headline": "巨石阵跨出历史性一步：获准举办首场耗资近1.5万英镑的民事婚礼",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/couples-can-marry-at-stonehenge-for-the-first-time-but-it-will-cost-almost-15000-13621037"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "应对美国国会政治新局：黄仁勳遭严厉质询凸显科技巨头地缘困境",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "印度的千亿晶片雄心：砸重金招揽人才但短期内仍难撼动台韩主导地位",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cj20q3nvp01xo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "十二年漫长等待的曙光：马航MH370搜寻行动在南印度洋正式重启",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cqp83dyz36mko/trad?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越政坛高规格固权：阿邦佐哈里警告切勿引狼入室并力辩DBOS财政健全",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/they-only-looked-at-the-outflow-premier-rebuts-swaks-bankruptcy-claims-over-dbos-sukuk-financing/"
+          },
+          {
+            "headline": "捍卫石油权益的底气：砂政盟力争82席全胜并确保美里大胜以巩固谈判筹码",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/if-we-are-strong-we-can-negotiate-gps-clean-sweep-big-majorities-in-miri-needed-to-defend-sarawaks-oil-rights/"
+          },
+          {
+            "headline": "选举前夕的最后冲刺：砂拉越州选举提前投票日于周二全面展开",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ERWs5YkpuS2I2TTNHUmEya3k4NFFteXZyY3d5NXAyOEpRUHoyUGR1Z2Jub3M3YThOZmZIa2ZqdWtSUXdXWEprLTJHbXBWWXln?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "weekday_en": "Sunday",
     "weekday_zh": "星期日",
