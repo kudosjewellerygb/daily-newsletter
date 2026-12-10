@@ -103,12 +103,12 @@ def build_podcast(
         subprocess.run(cmd, check=True, capture_output=True, text=True)
     else:
         # Timeline layout with warm light background music at every chapter start and end:
-        # - Ch1 (World) start: 2.20s solo intro lead-in, ducks softly under opening greeting
+        # - Ch1 (World) start: 5.00s solo light-music intro theme, ducks softly under date/weekday welcome
         # - Ch1 end -> Ch2 (UK) start, Ch2 end -> Ch3 (China) start, Ch3 end -> Ch4 (Kuching) start:
         #   stinger begins 0.85s before previous chapter finishes (softly under closing words),
         #   blooms across a 2.15s musical break, then ducks gently under the next chapter's opening
         # - Ch4 (Kuching) end: outro fades in 4.20s before speech ends and resolves cleanly over 3.80s tail
-        intro_lead = 2.20
+        intro_lead = 5.00
         chapter_gap = 2.15
         stinger_pre_end = 0.85
         outro_pre_end = 4.20
