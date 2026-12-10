@@ -282,14 +282,14 @@ def send_gmail_smtp(email_payload: dict[str, str]) -> bool:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Autonomous 21:00 UK daily-newsletter runner.")
     parser.add_argument("--date", default=None, help="Override date YYYY-MM-DD (default: today in Europe/London)")
-    parser.add_argument("--enforce-london-hour", type=int, default=None, help="Exit 0 early if Europe/London hour != N (handles GMT/BST)")
+    parser.add_argument("--enforce-london-hour", type=int, default=None, help="Exit 0 early if Europe/London hour < N or today is already published (handles GMT/BST and cron delays)")
     parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite"))
     parser.add_argument("--base-url", default=None, help="Public site base URL for RSS feed")
     args = parser.parse_args()
 
     now_uk = get_london_now()
-    if args.enforce_london_hour is not None and now_uk.hour != args.enforce_london_hour:
-        print(f"Current Europe/London time is {now_uk.strftime('%Y-%m-%d %H:%M %Z')} (waiting for hour {args.enforce_london_hour:02d}); skipping.")
+    if args.enforce_london_hour is not None and now_uk.hour < args.enforce_london_hour:
+        print(f"Current Europe/London time is {now_uk.strftime('%Y-%m-%d %H:%M %Z')} (waiting for hour >= {args.enforce_london_hour:02d}); skipping.")
         return 0
 
     date_str = args.date or now_uk.strftime("%Y-%m-%d")
@@ -298,6 +298,11 @@ def main() -> int:
     weekday_en = WEEKDAYS_EN[d_obj.weekday()]
 
     base_dir = Path(__file__).resolve().parent.parent
+    if args.enforce_london_hour is not None:
+        existing_mp3 = base_dir / "docs" / "episodes" / f"subao-{date_str}.mp3"
+        if existing_mp3.exists():
+            print(f"Episode for {date_str} already published ({existing_mp3.name}); skipping.")
+            return 0
     config_path = base_dir / "config" / "sources.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
     out_dir = base_dir / "output"
