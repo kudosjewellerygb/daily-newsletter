@@ -200,6 +200,7 @@ def strip_fences(text: str) -> str:
 def generate_briefing_and_script(date_str: str, weekday_zh: str, model: str | None) -> tuple[str, str]:
     d = dt.date.fromisoformat(date_str)
     title_date = f"{d.year}年{d.month}月{d.day}日（{weekday_zh}）"
+    spoken_date = f"{d.year}年{d.month}月{d.day}日，{weekday_zh}"
 
     live_news = gather_live_news()
 
@@ -247,7 +248,7 @@ STRICT RULES:
    ## 速报·中国篇
    ## 速报·古晋砂拉越篇
 2. Every dialogue line MUST start with `**小云：** ` or `**小晓：** `.
-3. Open `## 速报·全球篇` with a warm 21:00 evening welcome ("晚上好，欢迎收听今天的每日速报……") and close `## 速报·古晋砂拉越篇` with a warm sign-off ("感谢收听今天的每日速报，我们明晚九点再见！").
+3. Open `## 速报·全球篇` IMMEDIATELY with today's date, weekday, and a warm 21:00 evening welcome — the VERY FIRST line by **小云：** MUST announce `{spoken_date}` (e.g. `**小云：** 晚上好，今天是{spoken_date}，欢迎收听每日速报。`), followed by **小晓：** greeting listeners and briefly previewing today's four regions (全球、英国、中国、古晋砂拉越). Close `## 速报·古晋砂拉越篇` with a warm sign-off ("感谢收听今天的每日速报，我们明晚九点再见！").
 4. Discuss EVERY ONE of the 13 stories naturally in back-and-forth conversation (background, core figures, implications) — never dry headline reading.
 5. Keep total spoken length balanced (~500–600 Chinese characters per chapter) so the final 1.0x MP3 with light chapter music lands smoothly between 8 and 10 minutes.
 6. Output ONLY the Markdown script starting with `# 速报播客脚本 — {date_str}`.
