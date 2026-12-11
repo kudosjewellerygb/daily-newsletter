@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-11",
+    "weekday_en": "Friday",
+    "weekday_zh": "星期五",
+    "title": "速报 2026-12-11 (Friday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-11.mp3",
+    "file_size_bytes": 5691380,
+    "duration_sec": 691.41,
+    "pub_date_rfc2822": "Fri, 11 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 194.77,
+      "cn": 366.98,
+      "my": 515.75
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "泽连斯基谴责俄军对乌巴士“疯狂”袭击并致29人死",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "特朗普祝贺以色列新总理艾森科特上台而内塔尼亚胡誓言抗争",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "厄立特里亚强制征兵力度升级迫使大批民众逃往山区",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国经济十月表现停滞但整体增长态势依然保持稳健",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国政府紧急调查重大数据泄露事件涉及多国护照信息",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
+          },
+          {
+            "headline": "行业监管机构对曼城俱乐部审计事务所及四名会计师展开调查",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
+          },
+          {
+            "headline": "瑞安航空遭遇严重网络攻击导致约五十万乘客个人资料外泄",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "中央经济工作会议定调2027年经济并首次将AI就业风险纳入议程",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "纽约中国籍厨师遇害案引发持续震动当地市长就回应迟缓致歉",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英伟达高层国会作证陷芯片走私风波而中国航展大秀尖端军事科技",
+            "source_media": "The Guardian",
+            "source_url": "https://www.guardian.co.uk/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越看守总理阿邦佐哈里下达最后通牒警告联邦须在月底前解决天然气权益",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/deliver-by-december-or-face-us-in-court-abang-johari-on-sarawak-gas-rights/"
+          },
+          {
+            "headline": "古晋及三马拉惹将迎来2吉瓦电力增量并落实捷运与医疗扩招计划",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/2gw-power-boost-for-kuching-samajaya-and-upcoming-tanjung-embang-aerotropolis-abang-johari/"
+          },
+          {
+            "headline": "砂拉越全州1308个投票中心全面就绪迎接关键州选举投开票",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/like-empty-cans-dpm-fadillah-blasts-dap-over-unfulfilled-40pct-oil-royalty-promise-bridge-funding-cuts/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "weekday_en": "Thursday",
     "weekday_zh": "星期四",
@@ -1360,109 +1463,6 @@
             "headline": "三马拉朱州议席爆发三方混战：GPS迎战达雅党与砂肯雅兰党夹击",
             "source_media": "DayakDaily",
             "source_url": "https://dayakdaily.com/samalaju-set-for-three-cornered-battle-between-gps-pbds-pbk/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-27",
-    "weekday_en": "Friday",
-    "weekday_zh": "星期五",
-    "title": "速报 2026-11-27 (Friday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-11-27.mp3",
-    "file_size_bytes": 4489533,
-    "duration_sec": 533.74,
-    "pub_date_rfc2822": "Fri, 27 Nov 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 133.18,
-      "cn": 270.45,
-      "my": 385.39
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "欧盟峰会就1.76万亿美元长期预算及490亿美元援乌贷款陷入僵局",
-            "source_media": "Al Jazeera",
-            "source_url": "https://www.aljazeera.com/economy/2026/11/26/eu-leaders-struggle-to-agree-on-long-term-budget-more-money-for-ukraine"
-          },
-          {
-            "headline": "西班牙11月29日提前大选：住房危机引爆民意，极右翼或首入内阁",
-            "source_media": "Al Jazeera",
-            "source_url": "https://www.aljazeera.com/news/2026/11/27/spains-2026-election-explained-in-maps-and-charts"
-          },
-          {
-            "headline": "联合国难民署警告：严重资金削减致560万流离失所者失去性别暴力防护",
-            "source_media": "UN News",
-            "source_url": "https://news.un.org/en/story/2026/11/1168888"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "英国净移民骤降至7.7万，创1997年以来（不含疫情期）新低",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/uk-news/2026/nov/26/net-migration-to-uk-falls-to-lowest-level-since-1997-excluding-pandemic"
-          },
-          {
-            "headline": "近百名工党议员致信首相伯纳姆，反对批准北海罗斯班克油田开发",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/politics/2026/nov/26/labour-split-over-rosebank-oilfield-exposed-by-letter-from-nearly-100-mps"
-          },
-          {
-            "headline": "伦敦地铁RMT工会司机展开24小时罢工，圣诞季前夕通勤承压",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/uk-news/2026/nov/26/tube-drivers-strike-will-cause-severe-disruption-to-network-on-thursday-and-friday"
-          },
-          {
-            "headline": "英国LNER列车持刀行凶案宣判：被告14项企图谋杀罪名全部成立",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/uk-news/2026/nov/26/anthony-williams-guilty-attempted-murder-lner-train"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "美团2026年三季度营收超预期增21.6%，净利润20.71亿元同比转正",
-            "source_media": "财新网",
-            "source_url": "https://companies.caixin.com/2026-11-27/102509394.html"
-          },
-          {
-            "headline": "《国际科技创新中心指数2026》发布：北京首超纽约跃居全球第二",
-            "source_media": "中国新闻网",
-            "source_url": "https://www.bj.chinanews.com.cn/news/2026/1127/104108.html"
-          },
-          {
-            "headline": "国内成品油价格迎“两连跌”，汽柴油每吨分别下调440元和425元",
-            "source_media": "新华网",
-            "source_url": "https://www.news.cn/fortune/20261126/36496a70e3cb462b8f36bd371a11e09e/c.html"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "砂拉越州选提名日在即：44席暂现无人挑战，选委会征询总检察署意见",
-            "source_media": "Malay Mail",
-            "source_url": "https://www.malaymail.com/news/malaysia/2026/11/27/could-gps-form-sarawaks-government-tomorrow-as-44-seats-stand-uncontested-ec-seeks-agcs-legal-view/244983"
-          },
-          {
-            "headline": "东马首家宜家（IKEA）于古晋石角开业，主打全马首家小型门店与西马同价",
-            "source_media": "Malay Mail",
-            "source_url": "https://www.malaymail.com/news/malaysia/2026/11/27/hej-kuching-ikea-opens-its-first-east-malaysia-store-at-the-pines-mall-today/244931"
-          },
-          {
-            "headline": "砂拉越电信商Reach Ten将部署逾1200套星链支援州选，三季度营收飙升85%",
-            "source_media": "The Star",
-            "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/reach-ten-expects-stronger-recurring-revenue-from-fibre-starlink-deployments"
           }
         ]
       }

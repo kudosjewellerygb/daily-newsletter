@@ -5,7 +5,7 @@
     <link>https://kudosjewellerygb.github.io/daily-newsletter/</link>
     <language>zh-cn</language>
     <description>Daily 21:00 UK conversational Chinese news briefing covering 13 verified stories in fixed order: World News (3), UK (4), China full-scope (3), and Kuching, Sarawak / Malaysia (3).</description>
-    <lastBuildDate>Thu, 10 Dec 2026 21:21:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:14:34 +0000</lastBuildDate>
     <atom:link href="https://kudosjewellerygb.github.io/daily-newsletter/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Kelvin Daily Briefing</itunes:author>
     <itunes:subtitle>每日速报 · World, UK, China &amp; Kuching Conversational News Podcast</itunes:subtitle>
@@ -25,6 +25,43 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>速报 2026-12-11 (Friday) — World, UK, China &amp; Kuching</title>
+      <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-12-11</link>
+      <guid isPermaLink="false">kelvin-daily-briefing-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Daily 4-region Chinese news podcast (2026-12-11, Friday) — World, UK, China &amp; Kuching.
+
+Chapters:
+00:00 全球 · World News
+03:15 英国 · UK
+06:07 中国 · China
+08:36 古晋·砂拉越 · Kuching
+
+Headlines:
+[全球]
+1. 泽连斯基谴责俄军对乌巴士“疯狂”袭击并致29人死
+2. 特朗普祝贺以色列新总理艾森科特上台而内塔尼亚胡誓言抗争
+3. 厄立特里亚强制征兵力度升级迫使大批民众逃往山区
+[英国]
+1. 英国经济十月表现停滞但整体增长态势依然保持稳健
+2. 英国政府紧急调查重大数据泄露事件涉及多国护照信息
+3. 行业监管机构对曼城俱乐部审计事务所及四名会计师展开调查
+4. 瑞安航空遭遇严重网络攻击导致约五十万乘客个人资料外泄
+[中国]
+1. 中央经济工作会议定调2027年经济并首次将AI就业风险纳入议程
+2. 纽约中国籍厨师遇害案引发持续震动当地市长就回应迟缓致歉
+3. 英伟达高层国会作证陷芯片走私风波而中国航展大秀尖端军事科技
+[马来西亚（古晋·砂拉越）]
+1. 砂拉越看守总理阿邦佐哈里下达最后通牒警告联邦须在月底前解决天然气权益
+2. 古晋及三马拉惹将迎来2吉瓦电力增量并落实捷运与医疗扩招计划
+3. 砂拉越全州1308个投票中心全面就绪迎接关键州选举投开票</description>
+      <enclosure url="https://kudosjewellerygb.github.io/daily-newsletter/episodes/subao-2026-12-11.mp3" length="5691380" type="audio/mpeg" />
+      <itunes:duration>11:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://kudosjewellerygb.github.io/daily-newsletter/cover.jpg" />
+    </item>
     <item>
       <title>速报 2026-12-10 (Thursday) — World, UK, China &amp; Kuching</title>
       <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-12-10</link>
@@ -491,43 +528,6 @@ Headlines:
 3. 三马拉朱州议席爆发三方混战：GPS迎战达雅党与砂肯雅兰党夹击</description>
       <enclosure url="https://kudosjewellerygb.github.io/daily-newsletter/episodes/subao-2026-11-28.mp3" length="4903268" type="audio/mpeg" />
       <itunes:duration>09:44</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:image href="https://kudosjewellerygb.github.io/daily-newsletter/cover.jpg" />
-    </item>
-    <item>
-      <title>速报 2026-11-27 (Friday) — World, UK, China &amp; Kuching</title>
-      <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-11-27</link>
-      <guid isPermaLink="false">kelvin-daily-briefing-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 21:00:00 +0000</pubDate>
-      <description>Daily 4-region Chinese news podcast (2026-11-27, Friday) — World, UK, China &amp; Kuching.
-
-Chapters:
-00:00 全球 · World News
-02:13 英国 · UK
-04:30 中国 · China
-06:25 古晋·砂拉越 · Kuching
-
-Headlines:
-[全球]
-1. 欧盟峰会就1.76万亿美元长期预算及490亿美元援乌贷款陷入僵局
-2. 西班牙11月29日提前大选：住房危机引爆民意，极右翼或首入内阁
-3. 联合国难民署警告：严重资金削减致560万流离失所者失去性别暴力防护
-[英国]
-1. 英国净移民骤降至7.7万，创1997年以来（不含疫情期）新低
-2. 近百名工党议员致信首相伯纳姆，反对批准北海罗斯班克油田开发
-3. 伦敦地铁RMT工会司机展开24小时罢工，圣诞季前夕通勤承压
-4. 英国LNER列车持刀行凶案宣判：被告14项企图谋杀罪名全部成立
-[中国]
-1. 美团2026年三季度营收超预期增21.6%，净利润20.71亿元同比转正
-2. 《国际科技创新中心指数2026》发布：北京首超纽约跃居全球第二
-3. 国内成品油价格迎“两连跌”，汽柴油每吨分别下调440元和425元
-[马来西亚（古晋·砂拉越）]
-1. 砂拉越州选提名日在即：44席暂现无人挑战，选委会征询总检察署意见
-2. 东马首家宜家（IKEA）于古晋石角开业，主打全马首家小型门店与西马同价
-3. 砂拉越电信商Reach Ten将部署逾1200套星链支援州选，三季度营收飙升85%</description>
-      <enclosure url="https://kudosjewellerygb.github.io/daily-newsletter/episodes/subao-2026-11-27.mp3" length="4489533" type="audio/mpeg" />
-      <itunes:duration>08:54</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:image href="https://kudosjewellerygb.github.io/daily-newsletter/cover.jpg" />
