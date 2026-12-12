@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-12",
+    "weekday_en": "Saturday",
+    "weekday_zh": "星期六",
+    "title": "速报 2026-12-12 (Saturday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-12.mp3",
+    "file_size_bytes": 5686580,
+    "duration_sec": 668.04,
+    "pub_date_rfc2822": "Sat, 12 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 209.64,
+      "cn": 375.18,
+      "my": 517.94
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "贝尔格莱德附近塞尔维亚炸药厂发生剧烈爆炸造成11人死亡并有逾1700人受伤",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "比利时首相德韦弗在经历数月预算谈判失败后宣布辞职",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "前加泰罗尼亚主席普伊格德蒙特在流亡西班牙多年后重申独立诉求",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国前广播公司掌门人呼吁就资金筹措展开理性辩论并支持家庭征收方案",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "乐高母公司Kirkbi计划全面收购英国主题公园巨头默林娱乐剩余股份",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国监管机构对涉嫌虚增收入的曼城俱乐部会计师事务所展开正式调查",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
+          },
+          {
+            "headline": "英国政府正紧急调查声称暴露王室与世界领袖护照数据的黑客事件",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "中央经济工作会议定定调2027年经济发展并将促进就业跃升为最大关切",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "习近平在经济议程中首次将人工智能就业风险纳入考量并指出平台经济三大问题",
+            "source_media": "Reuters/International",
+            "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5"
+          },
+          {
+            "headline": "中国籍厨师梁杰财在纽约遭袭身亡案引发海内外强烈震动与名人发声呼吁",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越政党联盟在第13届砂拉越选举中势如破竹豪取至少77席并实现压倒性胜出",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/results-of-the-13th-sarawak-election-polled-on-dec-12-2026/"
+          },
+          {
+            "headline": "土保党在砂拉越州选中大获全胜完成所参选47个议席的完美全胜清盘",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/walkovers-and-wipeouts-pbb-retains-its-47-seat-stronghold/"
+          },
+          {
+            "headline": "人联党主席沈桂贤回应民主行动党在古晋圣淘沙州席失利并感谢选民抉择",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/supp-president-woters-decision-to-unseat-dap-in-kota-sentosa/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "weekday_en": "Friday",
     "weekday_zh": "星期五",
@@ -1360,109 +1463,6 @@
             "headline": "美里遭遇严重暴雨侵袭引发水灾，六长屋及多所学校受灾所幸无人员疏散",
             "source_media": "DayakDaily",
             "source_url": "https://dayakdaily.com/six-longhouses-school-preschool-two-churches-hit-by-floods-in-miri-no-evacuations-reported/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-11-28",
-    "weekday_en": "Saturday",
-    "weekday_zh": "星期六",
-    "title": "速报 2026-11-28 (Saturday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-11-28.mp3",
-    "file_size_bytes": 4903268,
-    "duration_sec": 584.35,
-    "pub_date_rfc2822": "Sat, 28 Nov 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 155.45,
-      "cn": 323.76,
-      "my": 443.16
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "国际海洋法法庭驳回阿根廷停止福克兰群岛外海石油勘探请求",
-            "source_media": "UN News",
-            "source_url": "https://news.un.org/feed/view/en/story/2026/11/1168895"
-          },
-          {
-            "headline": "缅甸军方发动多起空袭造成婚礼现场与学校数十名平民惨死",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "以色列空袭加沙地带医疗诊所致无国界医生组织两名员工死亡",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "威尔士王妃凯特推出抗癌纪录片以真挚独白卸下王室“坚强面具”",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/kate-in-tears-over-her-childrens-voice-messages-in-cancer-documentary-13617149"
-          },
-          {
-            "headline": "伦敦东区16岁少女遇害案告破：嫌疑人在保释期间涉嫌谋杀被捕",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/man-arrested-on-suspicion-of-murdering-16-year-old-girl-in-east-london-13617507"
-          },
-          {
-            "headline": "英格兰与威尔士发布司法新指引要求法庭审判中彻底纠正强奸偏见",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "英国政府新学年课程改革出台：学校将强制设定日常儿童阅读时间",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "台湾2026“九合一”地方选举投票结束：民进党斩获颇丰引发北京关注",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "中国软实力扩张背后的异议声音：批评人士称其独立发声正被持续淹没",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "华盛顿政坛对美中高层互动深感错愕：美国对华批评者质疑特朗普及涉华政策",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "第13届砂拉越州选举提名日结束：砂政盟（GPS）狂扫29席实现创纪录无战事当选",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "砂政盟寻求连任石隆门候选人亨利哈里拟将石隆门打造为印尼访客交通枢纽",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/gps-tasik-biru-candidate-plans-to-position-bau-as-transit-hub-for-indonesian-visitors/"
-          },
-          {
-            "headline": "三马拉朱州议席爆发三方混战：GPS迎战达雅党与砂肯雅兰党夹击",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/samalaju-set-for-three-cornered-battle-between-gps-pbds-pbk/"
           }
         ]
       }
