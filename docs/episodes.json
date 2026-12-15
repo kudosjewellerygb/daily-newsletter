@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-15",
+    "weekday_en": "Tuesday",
+    "weekday_zh": "星期二",
+    "title": "速报 2026-12-15 (Tuesday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-15.mp3",
+    "file_size_bytes": 3262892,
+    "duration_sec": 396.54,
+    "pub_date_rfc2822": "Tue, 15 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 131.72,
+      "cn": 224.97,
+      "my": 300.83
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "俄乌双方在白俄罗斯完成战争爆发以来最大规模换俘",
+            "source_media": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war"
+          },
+          {
+            "headline": "美国总统特朗普同意就BBC诽谤诉讼案接受宣誓作证",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "联合国调查显示俄罗斯在乌克兰占领区强推课程以抹除儿童身份",
+            "source_media": "UN News",
+            "source_url": "https://news.un.org/feed/view/en/story/2026/12/1169007"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国首相伯纳姆因驻美大使泄密备忘录陷入外交风波",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador"
+          },
+          {
+            "headline": "英国监管机构取消91亿英镑汽车金融赔偿计划",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/motor-finance-compensation-scheme-effectively-dropped-by-regulator-fca-13623994"
+          },
+          {
+            "headline": "英国连锁超市Sainsbury's遭遇网络攻击导致客户数据泄露",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "伦敦地铁罢工在最后一刻取消",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck1ew543nx9zo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "中国甘肃发生5.4级地震造成至少62人死亡",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+          },
+          {
+            "headline": "中国经济年底表现疲软，多项关键指标不及预期",
+            "source_media": "Reuters/International",
+            "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSDdwVFN3WnZXeTc2ajUtbFZ6RE95LVpCQzVLZDRiUUdJMEp3N2h2dnpiNGQxRVNjQ0w1dG5mNlkxSEw5dDRVY0tWeUFuUEp2U1NYdTIzeXdIclZmVWlTaXZiYVRocklScWNRSUdQajRVXzZob3lCaDd5aXUzTFA2YWp2UlVFRnhPei14SmR3bTRyTjRKTlRTNFRzaWVhS0tBaHM3YTFvcnByTk55?oc=5"
+          },
+          {
+            "headline": "美中领导人年度第四次会晤聚焦双边关系障碍",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越五人因涉嫌参与155公斤冰毒走私案被控",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/prison-officer-courier-firm-director-among-five-charged-over-155kg-drug-trafficking-plot/"
+          },
+          {
+            "headline": "砂拉越总理称需达到500万人口以驱动经济增长",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc25Ua1hsS01HZHpvSVdPVlBQLVpzdUtQTHVBZlJpTnBTU3lJWWcwMEJyWlU1YjU5XzMzRTVkeEcwSC00Nnk5QjhocEp1MWc5WnIyeDFZS283VE5fX1VMellFb29tdHRaTWZEbC1YWFM1OUtSZnBKRl9ST3AyV0JkOTF0MjFYZTR3VWRLX2dnZ0JCOWEzdmZJaEVCWjN0b3VEWXc5WktpMUJQYUhLN3l5VjRyUUpaUExSU2pzRlhJdk5vVkhJaVVIVlBrUjc?oc=5"
+          },
+          {
+            "headline": "砂拉越首个HPV DNA实验室在古晋家庭中心启用",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/rm18-7-mln-lppkn-sarawak-family-centre-houses-subfertility-clinic-states-first-hpv-dna-laboratory/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "weekday_en": "Monday",
     "weekday_zh": "星期一",
@@ -1360,109 +1463,6 @@
             "headline": "阿邦佐哈里强调持续强化技职教育以培育砂拉越未来产业转型人才",
             "source_media": "DayakDaily",
             "source_url": "https://dayakdaily.com/premier-strengthen-tvet-to-develop-skilled-workforce-for-sarawaks-future-industries/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-01",
-    "weekday_en": "Tuesday",
-    "weekday_zh": "星期二",
-    "title": "速报 2026-12-01 (Tuesday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-01.mp3",
-    "file_size_bytes": 4808636,
-    "duration_sec": 566.09,
-    "pub_date_rfc2822": "Tue, 01 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 160.49,
-      "cn": 302.82,
-      "my": 429.59
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "辉达执行长黄仁勳赴国会闭门听证否认泄密",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "朝鲜领导人金正恩抵京开启对华国事访问",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "以色列极端分子焚烧约旦河西岸教堂遭谴责",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "英国电影界泰斗迈克尔·凯恩爵士逝世享年93岁",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国驻乌克兰基辅大使馆官邸遭俄军袭击波及",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英格兰及威尔士遭遇狂风暴雨袭击引发严重洪涝",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国折扣零售巨头Poundstretcher面临出售",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "朝鲜最高领导人金正恩访问北京并与习近平会谈",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "黄仁勳因涉中国间谍及保密争议赴美国会质询",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cq8e0yexzd5go/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "香港油麻地仓库突发大火引发消防安全严查",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "美里监狱官与古晋货运员工涉利用军方资产走私毒品被捕",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/miri-prison-officer-kuching-freight-forwarding-company-staff-held-in-drug-smuggling-case-using-rmaf-assets/"
-          },
-          {
-            "headline": "砂拉越副总理促选民在林邦联邦领土争议中理性评估宣言",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/deputy-premier-urges-voters-to-weigh-manifestos-amid-limbang-federal-territory-proposal/"
-          },
-          {
-            "headline": "砂消费者协会促银行解释信用卡额度未经授权遭篡改事件",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/bank-urged-to-explain-unauthorised-credit-card-limit-change-after-customer-loses-over-rm30000/"
           }
         ]
       }
