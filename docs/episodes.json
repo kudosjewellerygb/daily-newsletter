@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-16",
+    "weekday_en": "Wednesday",
+    "weekday_zh": "星期三",
+    "title": "速报 2026-12-16 (Wednesday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-16.mp3",
+    "file_size_bytes": 4899380,
+    "duration_sec": 579.69,
+    "pub_date_rfc2822": "Wed, 16 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 174.83,
+      "cn": 330.92,
+      "my": 448.64
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "以色列炮击叙利亚南部导致四名联合国维和人员丧生",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "美俄代表团出席乌克兰冲突爆发以来最大规模战俘交换",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "美国最高法院同意审理特朗普在名誉诽谤案中的上诉",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国文化大臣公布针对每户家庭的全新BBC牌照费筹资方案",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "英国通胀率保持稳定因燃油降价对冲食品价格上涨压力",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "英国独立调查委员会听证称当权者因惧怕骚乱掩盖性侵帮派丑闻",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "英国首相伯恩罕表示准备削减公共开支以推进十年规划",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "中美元首G20峰会闭门会晤与AI监管博弈引发全球瞩目",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "中国十一月关键经济数据表现疲弱凸显内需复苏挑战",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "西北地区遭遇5.4级地震救援人员在严寒中搜救被困民众",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越政党联盟新内阁筹组在即民望组织呼吁重用乌鲁族代表",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "民主行动党张健仁将圣淘沙败选归咎于军事选票及低投票率",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "俄罗斯驻马大使考察砂拉越兽医设施寻求展开动物卫生合作",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "weekday_en": "Tuesday",
     "weekday_zh": "星期二",
@@ -1360,109 +1463,6 @@
             "headline": "旅游部迎马航重启飞往釜山航线，积极开拓韩国南部旅游市场",
             "source_media": "DayakDaily",
             "source_url": "https://dayakdaily.com/flight-to-busan-resumes-ministry-looks-to-tap-southern-south-korea-market-with-revived-route/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-02",
-    "weekday_en": "Wednesday",
-    "weekday_zh": "星期三",
-    "title": "速报 2026-12-02 (Wednesday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-02.mp3",
-    "file_size_bytes": 3727940,
-    "duration_sec": 436.39,
-    "pub_date_rfc2822": "Wed, 02 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 114.8,
-      "cn": 226.47,
-      "my": 330.87
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "卢比奥警告乌克兰战争有蔓延至北约领土及全球风险",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "乌克兰多地遭俄军猛烈空袭造成25人死亡并波及德国驻基辅使馆",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "开普敦殡仪馆发现122具遗体引发南非警方全面欺诈调查",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "英国内阁就被推迟至明年的罗斯班克油田开发项目展开激烈争论",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国首相与保守党领袖巴德诺赫在首相问答环节就学校改革激烈交锋",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/ckq6e0qpd28qo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国反恐警察在赫特福德郡逮捕两名涉嫌协助伊朗情报人员的嫌疑人",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c3x29pkel15do?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "人工智能大臣提醒英国民众开设第二银行账户以防范重大网络瘫痪",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "朝鲜最高领导人金正恩对中国进行国事访问并同习近平举行双边会谈",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "美国国防部声称中国近期成功测试可直接摧毁卫星的新型太空武器",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英伟达CEO黄仁勳就芯片出口及敏感信息质询赴美国会接受严峻听证",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "砂拉越总理阿邦佐哈里驳回反对党对私人飞机租赁案的翻炒攻击",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/judge-for-yourselves-premier-says-opposition-keeps-bringing-up-trivial-recycled-issues/"
-          },
-          {
-            "headline": "砂拉越恒翼航空澄清猎鹰飞机租赁并指普华永道报告与指控无关",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/hornbill-skyways-sets-record-straight-on-falcon-aircraft-lease-says-pwc-report-unrelated/"
-          },
-          {
-            "headline": "阿邦佐哈里强调持续强化技职教育以培育砂拉越未来产业转型人才",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/premier-strengthen-tvet-to-develop-skilled-workforce-for-sarawaks-future-industries/"
           }
         ]
       }
