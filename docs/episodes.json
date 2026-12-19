@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-19",
+    "weekday_en": "Saturday",
+    "weekday_zh": "星期六",
+    "title": "速报 2026-12-19 (Saturday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-19.mp3",
+    "file_size_bytes": 5496236,
+    "duration_sec": 650.82,
+    "pub_date_rfc2822": "Sat, 19 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 201.33,
+      "cn": 369.5,
+      "my": 512.83
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "罗马尼亚指控俄罗斯袭击北约领海内三艘货船",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国国务院计划向以色列军售61亿英镑武器引发民主党强烈不满",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "乌克兰称已锁定基辅高级将领汽车炸弹案嫌疑人",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国首相伯汉姆强硬回应对国王查尔斯废除上议院计划的匿名批评",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately"
+          },
+          {
+            "headline": "英国格拉斯哥嘉年华游乐设施发生惨烈事故致一女子生命垂危",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/girl-9-and-two-women-injured-including-one-in-critical-condition-on-carnival-ride-13625544"
+          },
+          {
+            "headline": "伦敦德里深夜民宅大火致三人死亡两人因吸入浓烟入院",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国新法正式生效：杀害伴侣的父母将自动剥夺抚养权",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/parents-who-kill-partner-will-automatically-lose-rights-over-children-under-jades-law-13624904"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "《沙丘3》中國首映禮取消：發行方就服裝設計師言論風波致歉",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美國國會通過法案禁止中國汽車銷售至2042年送交特朗普",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美國商務部長盧特尼克就輝瑞晶片與對華出口政策接受國會嚴厲質詢",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "马来西亚与中国黑龙江探讨建立友好省州与城市合作以提振旅游业",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/malaysia-chinas-heilongjiang-explore-sister-city-ties-to-boost-tourism-cooperation/"
+          },
+          {
+            "headline": "砂拉越伊斯兰理事会敦促更多酒店业者申请清真认证以迎合市场需求",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/sic-urges-wider-hotel-participation-in-halal-certification-as-swak-records-45/"
+          },
+          {
+            "headline": "砂拉越总人口2025年估算达253万人：少子化与老龄化趋势渐显",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/fewer-babies-more-elderly-as-sarawak-population-estimated-at-2-53-million-in-2025/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "weekday_en": "Friday",
     "weekday_zh": "星期五",
@@ -1293,174 +1396,6 @@
           },
           {
             "headline": "新加坡计划于2027年在沙巴与砂拉越设立领事馆 进一步深化东马外交经贸联系",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "weekday_en": "Saturday",
-    "weekday_zh": "星期六",
-    "title": "速报 2026-12-05 (Saturday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-05.mp3",
-    "file_size_bytes": 3843308,
-    "duration_sec": 461.27,
-    "pub_date_rfc2822": "Sat, 05 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 107.58,
-      "cn": 236.55,
-      "my": 342.49
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "美国军队在胡德堡执行自1961年以来的首次行刑",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** BBC World | [原文链接](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "美军战机霍尔木兹海峡坠毁飞行员获救",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** BBC World | [原文链接](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "巴基斯坦矿区遭武装分子袭击造成八人死亡",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** BBC World | [原文链接](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "英吉利海峡发生小船事故导致儿童难民不幸身亡",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** Sky News | [原文链接](https://news.sky.com/story/child-migrant-dies-after-incident-on-small-boat-in-english-channel-13620003)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "英军情六处负责人警告世界面临前所未有危险",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** Sky News | [原文链接](https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "赫尔与东约克郡市长宣布退出改革党并将独立任职",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** Sky News | [原文链接](https://news.sky.com/story/reform-mayor-quits-party-to-sit-as-independent-blaming-obstacles-in-national-politics-13620144)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "涉及七名患者死亡的心胸外科医生遭到NHS解雇",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** BBC News | [原文链接](https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss)",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "福建高速公路隧道发生严重货车起火事故致二十六人遇难",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** The Guardian | [原文链接](https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "消息称中国拟出台新规限制人类与机器人过度情感陪伴",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** BBC中文 | [原文链接](https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "黄仁勳在美参议院听证会上承认AI晶片被走私至中国",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** BBC中文 | [原文链接](https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss)",
-            "source_media": null,
-            "source_url": null
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "教师在古晋学校遭砍伤事件一名十六岁学生被扣留",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** Malay Mail / Local | [原文链接](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pTlVPTFJmeW9KYWVoOHBtRGdWeV9CSDZNemw3RllsMUQyV3dqaEdxTmpYMUY0c0lFakl0SkMyZWJzUk45Ym5WUlRlZWtaSFBFdTZvUTY0SWZzajBiZXc?oc=5)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "数千民众聚集古晋市中心参与色彩缤纷年度圣诞游行",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** Malay Mail / Local | [原文链接](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMURvRXI0LWt1Y1RaQTV6VVBiUGpPTU1VLXFGMllNNWU1MmE5VjdSQ1NnTjl2ZUR0bzNwd21qQVdJeHRBVUExXzF5dzdUaTF5Z0pjUkpETGhpWUYtczNFRWFIeFBFNjY5cllFelRoczgyVnRBb1FUc1hROGk0TGJDOC1VX3NUM21jd2hudHBYTmpLOTlRNTY5RXl3eXR4WEVKRFFVbVMzMFMtB05KdXd5Y29POFFPcjZkOVF6QlI0d2dJWENtM1BMTA?oc=5)",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "净选盟砂拉越分会警告长屋头人不得为政党助选",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "**来源：** DayakDaily | [原文链接](https://dayakdaily.com/bersih-sarawak-tuai-rumah-headmen-must-not-campaign-for-political-parties/)",
             "source_media": null,
             "source_url": null
           }
