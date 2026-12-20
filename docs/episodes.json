@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday_en": "Sunday",
+    "weekday_zh": "星期日",
+    "title": "速报 2026-12-20 (Sunday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-20.mp3",
+    "file_size_bytes": 3602564,
+    "duration_sec": 433.02,
+    "pub_date_rfc2822": "Sun, 20 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 122.38,
+      "cn": 225.23,
+      "my": 321.07
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "贝鲁特发生大规模抗议与枪击事件",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "克里米亚大桥再遭袭击导致铁路中断",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "以色列反政府示威演变成暴力冲突",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "首相府警告必须立即停止针对国王的未经授权吹风",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
+          },
+          {
+            "headline": "英国气象局称圣诞节气温或打破百年纪录",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970"
+          },
+          {
+            "headline": "英王查尔斯三世首次选择在海格罗夫发表圣诞演讲",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973"
+          },
+          {
+            "headline": "肯特郡突发疑似枪击案导致少年受伤警方逮捕七人",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/seven-suspects-arrested-after-teenager-injured-in-suspected-shooting-13626122"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "美国商务部扩大出口管制清单罕见纳入多项台湾实体",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "電影《沙丘3》中國首映禮因涉達賴言論風波取消",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "日本批准大幅增加防衛開支並將中國定為最大戰略挑戰",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "峇都林当支部副主席黄鸿圣表态料不参选第16届全国大选",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/wee-hong-seng-unlikely-to-contest-next-ge-to-focus-on-mayoral-duties/"
+          },
+          {
+            "headline": "传统防守失误致古晋市足球俱乐部主场不敌雪兰莪",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/two-defensive-errors-cost-kuching-city-fc-in-0-2-loss-to-selangor-fc/"
+          },
+          {
+            "headline": "马当路段发生轿车坠沟惨剧致著名歌手罗兹米拉及私人教练丧生",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "weekday_en": "Saturday",
     "weekday_zh": "星期六",
@@ -1295,109 +1398,6 @@
             "headline": "选举前夕的最后冲刺：砂拉越州选举提前投票日于周二全面展开",
             "source_media": "Malay Mail / Local",
             "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ERWs5YkpuS2I2TTNHUmEya3k4NFFteXZyY3d5NXAyOEpRUHoyUGR1Z2Jub3M3YThOZmZIa2ZqdWtSUXdXWEprLTJHbXBWWXln?oc=5"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "weekday_en": "Sunday",
-    "weekday_zh": "星期日",
-    "title": "速报 2026-12-06 (Sunday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-06.mp3",
-    "file_size_bytes": 4948148,
-    "duration_sec": 590.03,
-    "pub_date_rfc2822": "Sun, 06 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 165.59,
-      "cn": 318.12,
-      "my": 455.29
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "悉尼邦迪海滩数千民众聚集 悼念犹太教节日枪击案一周年",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "美国民主党参议院领袖查克·舒默宣布2028年不再寻求连任",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "以色列反对党领袖艾森科特宣布组建新政府 寻求逼宫内塔尼亚胡",
-            "source_media": "Al Jazeera",
-            "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "独立委员会公布958页重磅文件 直指曼城高层明知故犯规避财务规则",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国商务大臣乔纳森·雷诺兹公开警告 呼吁避免立法阻碍人工智能发展",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英吉利海峡单日偷渡人数创年内新高 肯特郡警方逮捕两名涉案嫌疑人",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/more-than-800-migrants-crossed-channel-on-small-boats-on-saturday-a-record-high-this-year-13620720"
-          },
-          {
-            "headline": "英国两名男子遭迪拜扣押18年后获释 在英国政府干预下终返故里",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "福建境内高速公路隧道发生严重货车起火事故 官方通报致26人不幸遇难",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-expressway-tunnel"
-          },
-          {
-            "headline": "美国弗吉尼亚州联邦法官下令释放 被捕普林斯顿大学中国籍神经科学研究员",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
-          },
-          {
-            "headline": "吉利英国高管警告称中国车企激进价格战即将向英国市场全面外溢",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "砂拉越古晋校园惊传校园砍人血案 16岁学生涉嫌持斧袭击导致教师受伤",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "马来西亚与文莱正积极探讨推行联合数码通行证 以便利沙巴砂拉越跨境旅游",
-            "source_media": null,
-            "source_url": null
-          },
-          {
-            "headline": "新加坡计划于2027年在沙巴与砂拉越设立领事馆 进一步深化东马外交经贸联系",
-            "source_media": null,
-            "source_url": null
           }
         ]
       }
