@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-22",
+    "weekday_en": "Tuesday",
+    "weekday_zh": "星期二",
+    "title": "速报 2026-12-22 (Tuesday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-22.mp3",
+    "file_size_bytes": 5338508,
+    "duration_sec": 633.6,
+    "pub_date_rfc2822": "Tue, 22 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 184.76,
+      "cn": 343.91,
+      "my": 478.72
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "特朗普确认将白宫附近历史建筑出售给个人图书馆基金会招致批评",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "SpaceX成功实现星舰火箭历史上首次双级完整回收壮举",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "乌克兰总统宣称国产新型弹道导弹首次成功打击俄境内目标",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国税务海关总署否认隐瞒多达八百五十万人巨额数据泄露事件",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国政府最新官方数据显示国家借款成本大幅飙升百分之一百六十一",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+          },
+          {
+            "headline": "英国剑桥大学校长因遭遇严重行为不端指控被要求卸下官方职责",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/cambridge-university-chancellor-asked-to-step-back-from-all-official-%E2%80%8Dduties-amid-misconduct-probe-13626619"
+          },
+          {
+            "headline": "英国司法大臣宣布启用全新软件实现对电子标签罪犯数分钟内追踪",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/tagged-offenders-to-be-tracked-within-minutes-using-new-software-13626659"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "美国国会通过严格AI芯片出口管制法案引发中国与欧盟强烈批评",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国国会全票通过限制对华出口法案并向特朗普政权发出强烈信号",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+          },
+          {
+            "headline": "英国政坛因流亡香港媒体大亨黎智英住院事件再度掀起对华政策争论",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "马来西亚首相安华派定心丸强调政治不确定性下政府行政如常运转",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/pm-assures-govt-administration-will-continue-as-usual-amid-political-uncertainty-officials-on-standby/"
+          },
+          {
+            "headline": "砂拉越政党联盟与沙盟被视作希盟在国阵退出后面临政治危机的关键盟友",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/ph-must-keep-gps-grs-allies-close-to-survive-political-turmoil-following-bns-exit/"
+          },
+          {
+            "headline": "砂拉越前武吉阿瑟议员敦促官方厘清Petros与Petronas协议法律保障",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/ex-bukkit-assek-rep-seeks-clarity-on-legal-protection-of-swaks-rights-under-petros-petronas-deal/"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "weekday_en": "Monday",
     "weekday_zh": "星期一",
@@ -1295,109 +1398,6 @@
             "headline": "砂拉越州选举进入最后冲刺阶段，砂拉越政党联盟（GPS）高层积极调兵遣将，力求巩固执政地位。砂盟宣传主任拿督斯里阿都卡林公开严厉警告，任何代表或隶属砂盟成员党（如土保党PBB）的党员若执意以独立人士身份参选，将根据党章第12(3)(d)条文自动丧失党籍，绝不姑息。与此同时，联邦工程部长法迪拉也公开呼吁广大砂拉越青年积极利用各大社交媒体平台，为砂盟的政绩与候选人大力造势，以抵御反对党及独立候选人的合围挑战。",
             "source_media": null,
             "source_url": null
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-08",
-    "weekday_en": "Tuesday",
-    "weekday_zh": "星期二",
-    "title": "速报 2026-12-08 (Tuesday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-08.mp3",
-    "file_size_bytes": 4359452,
-    "duration_sec": 516.84,
-    "pub_date_rfc2822": "Tue, 08 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 147.26,
-      "cn": 279.28,
-      "my": 392.23
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "微软警告：全球AI安全正处于“借来的时间”",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "德国极右翼政党AfD首次在州议会掌权",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "黎巴嫩真主党因爆炸案呼吁全国大罢工",
-            "source_media": "Al Jazeera",
-            "source_url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "英国国家犯罪调查局揭露大规模在线强奸网络",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cr782q6jv0w0o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国政府拟对16岁以下青少年实施社交媒体禁令",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "Southport袭击案幸存者获颁乔治十字勋章",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/girl-injured-protecting-others-in-southport-attack-youngest-to-be-awarded-george-cross-13621610"
-          },
-          {
-            "headline": "英国议会批准30亿英镑初步修复计划",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "美司法部指控中国高管非法转移Nvidia AI芯片",
-            "source_media": "The Guardian",
-            "source_url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
-          },
-          {
-            "headline": "澳洲华裔会计师涉嫌为中国国安监视许智峯被捕",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "VOGUE中国版编辑“扶贫中”言论引发青年就业舆论风暴",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/c620524p924no/trad?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "砂拉越选举提前投票率达93.26%",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/16457-early-voters-cast-ballots-in-sarawak-turnout-reaches-93-26pct-as-of-5pm-dec-8/"
-          },
-          {
-            "headline": "古晋居民投诉ART项目施工噪音及干扰持续15个月",
-            "source_media": "Malay Mail / Local",
-            "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUC1IN09ldVlNVWxvem9PeVJTR0xmcl9XZXBWRXhyckktUUptbkc2QmtaeUpnVVVaUVNRVEFUZlY3YjJBNUtuTm9UeGFZNjZxOGUwQU1pWENoUFBKS0c5dUlsWWFRYm5CYjZFclNRU3R4OURBdWxINnRaazVLOTZ4UmR6SFJWZWNtTTBhN1dYSGY3a0RrbldvNlZDS0FzSEtFUF9IQXZ0RkZxOExqLVphOTgzMk16OEU2aWljWkxzVkRUbGU4ZmlRVS1aZw?oc=5"
-          },
-          {
-            "headline": "诗巫发生溺水事故：6岁男童获救，9岁兄长失踪",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/6yo-boy-rescued-9yo-brother-missing-in-sibu-river-incident/"
           }
         ]
       }
