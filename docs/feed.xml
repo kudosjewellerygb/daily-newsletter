@@ -5,7 +5,7 @@
     <link>https://kudosjewellerygb.github.io/daily-newsletter/</link>
     <language>zh-cn</language>
     <description>Daily 21:00 UK conversational Chinese news briefing covering 13 verified stories in fixed order: World News (3), UK (4), China full-scope (3), and Kuching, Sarawak / Malaysia (3).</description>
-    <lastBuildDate>Tue, 22 Dec 2026 21:40:51 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:42:17 +0000</lastBuildDate>
     <atom:link href="https://kudosjewellerygb.github.io/daily-newsletter/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Kelvin Daily Briefing</itunes:author>
     <itunes:subtitle>每日速报 · World, UK, China &amp; Kuching Conversational News Podcast</itunes:subtitle>
@@ -25,6 +25,43 @@
     <itunes:category text="News">
       <itunes:category text="Daily News" />
     </itunes:category>
+    <item>
+      <title>速报 2026-12-23 (Wednesday) — World, UK, China &amp; Kuching</title>
+      <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-12-23</link>
+      <guid isPermaLink="false">kelvin-daily-briefing-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Daily 4-region Chinese news podcast (2026-12-23, Wednesday) — World, UK, China &amp; Kuching.
+
+Chapters:
+00:00 全球 · World News
+01:47 英国 · UK
+03:23 中国 · China
+04:38 古晋·砂拉越 · Kuching
+
+Headlines:
+[全球]
+1. 俄罗斯空袭乌克兰造成至少14人死亡
+2. 贝鲁特机场通道因真主党支持者抗议受阻
+3. 秘鲁一周内发生第二起重大山体滑坡灾害数十人遇难
+[英国]
+1. 英国政府借贷成本飙升家庭收入停滞
+2. 英国超过百名议员兼职副业总收入达八百万英镑
+3. 法拉奇因威胁增加将获得国家资助的武装安保
+4. 2026年最后一次超级月亮将在今夜照亮英国夜空
+[中国]
+1. 美国国会通过限制先进AI芯片出口法案
+2. 传黎智英住院消息引发英国敦促中国放人
+3. 中国新疆MERS三病例来源不明引发科学界关注
+[马来西亚（古晋·砂拉越）]
+1. 砂拉越学术人员帕特里夏加宁宣誓就任上议员
+2. 砂拉越政府因网络安全隐患暂停电子支付服务
+3. 选举委员会提议在砂拉越新增17个州议席并重新命名11个议席</description>
+      <enclosure url="https://kudosjewellerygb.github.io/daily-newsletter/episodes/subao-2026-12-23.mp3" length="3057572" type="audio/mpeg" />
+      <itunes:duration>06:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://kudosjewellerygb.github.io/daily-newsletter/cover.jpg" />
+    </item>
     <item>
       <title>速报 2026-12-22 (Tuesday) — World, UK, China &amp; Kuching</title>
       <link>https://kudosjewellerygb.github.io/daily-newsletter/?ep=2026-12-22</link>

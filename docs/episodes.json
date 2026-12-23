@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-23",
+    "weekday_en": "Wednesday",
+    "weekday_zh": "星期三",
+    "title": "速报 2026-12-23 (Wednesday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-23.mp3",
+    "file_size_bytes": 3057572,
+    "duration_sec": 363.97,
+    "pub_date_rfc2822": "Wed, 23 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 106.73,
+      "cn": 203.44,
+      "my": 278.19
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "俄罗斯空袭乌克兰造成至少14人死亡",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "贝鲁特机场通道因真主党支持者抗议受阻",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "秘鲁一周内发生第二起重大山体滑坡灾害数十人遇难",
+            "source_media": "Al Jazeera",
+            "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国政府借贷成本飙升家庭收入停滞",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/government-borrowing-costs-rocket-by-161-as-household-incomes-flatline-13626687"
+          },
+          {
+            "headline": "英国超过百名议员兼职副业总收入达八百万英镑",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m"
+          },
+          {
+            "headline": "法拉奇因威胁增加将获得国家资助的武装安保",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "2026年最后一次超级月亮将在今夜照亮英国夜空",
+            "source_media": "BBC Weather",
+            "source_url": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "美国国会通过限制先进AI芯片出口法案",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "传黎智英住院消息引发英国敦促中国放人",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "中国新疆MERS三病例来源不明引发科学界关注",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越学术人员帕特里夏加宁宣誓就任上议员",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://https//news.google.com/rss/articles/CBMikAFBVV95cUxNQXl0c3A2aTNPU3lqUHVkUjA5M0xxQU1KNU42MHRRS3VwSG9yN283dUN4Q1JyQ3R5RkZRXzRUYVhhbGx3bXRiYk9HX0ltYW1aQnhXTlg5OTNYTkpWQWlfMjc1YVk1T2h6Rm1hNEZPWkZPM2xSTnh0MjJiNjZaY3lBeWZZd1h1TUpaVXQwVjVyaE8?oc=5"
+          },
+          {
+            "headline": "砂拉越政府因网络安全隐患暂停电子支付服务",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://https//news.google.com/rss/articles/CBMirwFBVV95cUxQZ2o0bGZKNUVLRmJzLWU1QnVzcUQxTXhUOWtCNThuOWhOY19IZTlSUTRJam4tS3Jpa0Z1ZWVwN09EMkp5SEFnTEktQm5pY19vSUtBd1VPa1dyRm92dzRVMFV4Q1B6azVaT2dzaFBxMTVveVlrcFBYeXlnTDZFUXU4WXgtLWZwTXlzc2Z2OTkzMi1ZcG9VY3hKSU1UTkRURWFqamI0MzdLNkh4MG1FVkdj?oc=5"
+          },
+          {
+            "headline": "选举委员会提议在砂拉越新增17个州议席并重新命名11个议席",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://https//news.google.com/rss/articles/CBMisgFBVV95cUxNSmJkZVBFZG5hazlCdGVZN2U3ZVN3MWh4YjN0eU4wd0ZUR3p4SWdCamtjeWlwUVVWSEtyeGZFUHJLaUJLQ2FiXzdURGt6a0Y1aFA5TVBMLTVWNzEyM0l5YTZfeG4yTW4wM1dFOUZTR2VjSVdkc005Q0VvV1ZuYTNZRFJxR1Nqa0xCTVY0ZGt3anowQm1malAwMVllb0xFNTlSRmtVRElSSjlQZVhpcWx3MUFR0gG3AUFVX3lxTE42MjVOX1FXTlVrX0l6X1VlMG5GN1k0c2hxX000Q2NzMTc1R1JkSnV6eFo0OTM1amp1NGlrV3J6RFFqYmt3RkJfdklLRWxhSzFsZjdhNHF1emN0dG1vZVo3R0NIa0tTNlc4TmJrMUxFdmZ0SktLQndtYlVObkdkOXhuV1lqX3BZb3c5RDRXWVFqdzRQbnVZYzMwRUVNaGZlYXhWTzR5QkgzVmV1dmFNNDR0UWxteXBhTQ?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "weekday_en": "Tuesday",
     "weekday_zh": "星期二",
