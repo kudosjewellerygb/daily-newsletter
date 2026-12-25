@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-25",
+    "weekday_en": "Friday",
+    "weekday_zh": "星期五",
+    "title": "速报 2026-12-25 (Friday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-25.mp3",
+    "file_size_bytes": 4960532,
+    "duration_sec": 585.67,
+    "pub_date_rfc2822": "Fri, 25 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 171.57,
+      "cn": 326.56,
+      "my": 445.65
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "圣诞节期间俄乌停火协议结束未爆发重大袭击",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "中国警告美国芯片法案可能引发全球经济混乱",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国圣诞节遭遇严重冬季风暴导致大面积航班延误断电",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英王查理三世发表圣诞文告强调科技绝不能掩盖人性光辉",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "威猛乐队经典金曲历经四十年摘得圣诞单曲榜首桂冠",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英格兰近百家医院未能达标致使超十万癌症患者面临延误",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+          },
+          {
+            "headline": "前国防大臣本·华莱士披露其遭俄罗斯法院指控涉嫌恐怖主义",
+            "source_media": "Sky News",
+            "source_url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "中国游客微信谈论海参崴历史归属遭俄法院以煽动仇恨为由罚款",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "中国多地进一步收紧圣诞节庆祝活动将平安夜与历史叙事结合",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国总统特朗普表示将批准并签署遏制中国获取先进制程AI芯片法案",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越登革热病例激增近八成三三马拉汉录得全州最大疫情增幅",
+            "source_media": "DayakDaily",
+            "source_url": "https://dayakdaily.com/sarawak-dengue-cases-surge-82-9pct-to-1377-samarahan-records-biggest-spike/"
+          },
+          {
+            "headline": "古晋土地与测量局正式迁至新地标希玛艾克斯昌大厦办公",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT0dtdmEzWU0yYzJPd1lTdG1YZWdpRGpjblBNTlJIY05NYkpISnFSRDJ3VUJlcEp3RFRvZ2tsZFhlc0NocGlOYzByVFUwNjJJY3lXcnhLdVFCNzlwUkNQckJyY2ttZkgxbDRQbzJhVm9VbmtzNXAzWWpCbERQVzk0dWpxWVVjMGF4SFJ1dUpMcFpqWGtGakpSMEFPaw?oc=5"
+          },
+          {
+            "headline": "砂拉越政党联盟领袖呼吁全民共同珍视与维护宗教族群和平",
+            "source_media": "Malay Mail / Local",
+            "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSC1FMVd0NVJxRmpLejVqQnd2QnhTbVJGenBldEFlUnBnMnJST3VvclV1OFRleTM5ZjBQV2NLWjMwaWZvQWJmam80bE5iX3RUNFZESEhSRHlGS0puNzRYcE9EWGdkVTVXeURvaTUxWHBrdUhvZVdNOGZfYlkxVWRmUzk3cnVhSDJNRl93Y0FJUUZvU0pZeGk5YjBjMTZtMVJQU3JMYzVSOUI?oc=5"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "weekday_en": "Thursday",
     "weekday_zh": "星期四",
@@ -1333,109 +1436,6 @@
             "headline": "人联党主席沈桂贤回应民主行动党在古晋圣淘沙州席失利并感谢选民抉择",
             "source_media": "DayakDaily",
             "source_url": "https://dayakdaily.com/supp-president-woters-decision-to-unseat-dap-in-kota-sentosa/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-11",
-    "weekday_en": "Friday",
-    "weekday_zh": "星期五",
-    "title": "速报 2026-12-11 (Friday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-11.mp3",
-    "file_size_bytes": 5691380,
-    "duration_sec": 691.41,
-    "pub_date_rfc2822": "Fri, 11 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 194.77,
-      "cn": 366.98,
-      "my": 515.75
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "泽连斯基谴责俄军对乌巴士“疯狂”袭击并致29人死",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "特朗普祝贺以色列新总理艾森科特上台而内塔尼亚胡誓言抗争",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "厄立特里亚强制征兵力度升级迫使大批民众逃往山区",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "英国经济十月表现停滞但整体增长态势依然保持稳健",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国政府紧急调查重大数据泄露事件涉及多国护照信息",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/uk-urgently-investigating-breach-appearing-to-expose-passports-of-royals-and-world-leaders-13622572"
-          },
-          {
-            "headline": "行业监管机构对曼城俱乐部审计事务所及四名会计师展开调查",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/man-city-accountants-and-audit-firm-under-investigation-by-watchdog-13622706"
-          },
-          {
-            "headline": "瑞安航空遭遇严重网络攻击导致约五十万乘客个人资料外泄",
-            "source_media": "Sky News",
-            "source_url": "https://news.sky.com/story/half-a-million-ryanair-passengers-hit-by-data-breach-13622764"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "中央经济工作会议定调2027年经济并首次将AI就业风险纳入议程",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "纽约中国籍厨师遇害案引发持续震动当地市长就回应迟缓致歉",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英伟达高层国会作证陷芯片走私风波而中国航展大秀尖端军事科技",
-            "source_media": "The Guardian",
-            "source_url": "https://www.guardian.co.uk/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "砂拉越看守总理阿邦佐哈里下达最后通牒警告联邦须在月底前解决天然气权益",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/deliver-by-december-or-face-us-in-court-abang-johari-on-sarawak-gas-rights/"
-          },
-          {
-            "headline": "古晋及三马拉惹将迎来2吉瓦电力增量并落实捷运与医疗扩招计划",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/2gw-power-boost-for-kuching-samajaya-and-upcoming-tanjung-embang-aerotropolis-abang-johari/"
-          },
-          {
-            "headline": "砂拉越全州1308个投票中心全面就绪迎接关键州选举投开票",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/like-empty-cans-dpm-fadillah-blasts-dap-over-unfulfilled-40pct-oil-royalty-promise-bridge-funding-cuts/"
           }
         ]
       }
