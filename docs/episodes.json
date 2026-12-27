@@ -1,5 +1,108 @@
 [
   {
+    "date": "2026-12-27",
+    "weekday_en": "Sunday",
+    "weekday_zh": "星期日",
+    "title": "速报 2026-12-27 (Sunday) — World, UK, China & Kuching",
+    "mp3_filename": "subao-2026-12-27.mp3",
+    "file_size_bytes": 5635844,
+    "duration_sec": 663.0,
+    "pub_date_rfc2822": "Sun, 27 Dec 2026 21:00:00 +0000",
+    "chapter_starts_sec": {
+      "global": 0.0,
+      "uk": 191.18,
+      "cn": 365.29,
+      "my": 498.88
+    },
+    "sections": [
+      {
+        "heading": "全球",
+        "items": [
+          {
+            "headline": "塞尔维亚学生运动在总统大选中宣告获胜",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "以色列对真主党发动空袭并击毙高级指挥官",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "美国驻联合国大使称古巴政权脆弱引发军事猜测",
+            "source_media": "BBC World",
+            "source_url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "英国",
+        "items": [
+          {
+            "headline": "英国北部与苏格兰铁路受严重干扰呼吁乘客避免出行",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "林肯郡圣诞节住宅火灾致两名男子身亡三人被捕",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "英国改革网因涉嫌请愿数据违规被举报至监管机构",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions"
+          },
+          {
+            "headline": "泰晤士河谷警察局两名摩托车警员M40车祸重伤",
+            "source_media": "BBC News",
+            "source_url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+          }
+        ]
+      },
+      {
+        "heading": "中国",
+        "items": [
+          {
+            "headline": "芬兰指控俄国一周两度侵犯领空并击落疑似巡航导弹",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "特朗普拟签晶片出口管制法案北京警告将致全球经济混乱",
+            "source_media": "BBC中文",
+            "source_url": "https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "headline": "中国出生率腰斩陷人口危机北京全力加码托育服务应对",
+            "source_media": "The Guardian",
+            "source_url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+          }
+        ]
+      },
+      {
+        "heading": "马来西亚（古晋·砂拉越）",
+        "items": [
+          {
+            "headline": "砂拉越副部长克里斯多夫誓言推行废料变财富计划",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "古晋失车追逐战引发四车连环撞警员走火腿部受伤",
+            "source_media": null,
+            "source_url": null
+          },
+          {
+            "headline": "古晋南市市长会晤镇江代表探讨砂拉越胡椒商机",
+            "source_media": null,
+            "source_url": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "weekday_en": "Saturday",
     "weekday_zh": "星期六",
@@ -1333,109 +1436,6 @@
             "headline": "选区投票率暴跌至百分之五十点五五引发民间团体呼吁全面审视选举参与度",
             "source_media": "DayakDaily",
             "source_url": "https://dayakdaily.com/did-predictable-results-keep-swakians-from-voting-rose-calls-for-review-as-turnout-falls-to-50-55-pct/"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "weekday_en": "Sunday",
-    "weekday_zh": "星期日",
-    "title": "速报 2026-12-13 (Sunday) — World, UK, China & Kuching",
-    "mp3_filename": "subao-2026-12-13.mp3",
-    "file_size_bytes": 3543356,
-    "duration_sec": 427.63,
-    "pub_date_rfc2822": "Sun, 13 Dec 2026 21:00:00 +0000",
-    "chapter_starts_sec": {
-      "global": 0.0,
-      "uk": 131.06,
-      "cn": 244.6,
-      "my": 341.18
-    },
-    "sections": [
-      {
-        "heading": "全球",
-        "items": [
-          {
-            "headline": "塞尔维亚工厂爆炸死亡人数升至14人，数千名居民持续疏散",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "美国路易斯安那州决选尘埃落定，共和党成功拿下国会众议院最后两席",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "加拿大与印度成功达成重磅贸易协议，两国将大幅削减双边关税",
-            "source_media": "BBC World",
-            "source_url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "英国",
-        "items": [
-          {
-            "headline": "伯恩汉姆表示若普京通过视频出席G20将留在会场当面「叫板」",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英格兰足球队队长哈里·凯恩荣获2026年BBC年度体育人物大奖",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国白金汉宫曾向外国政府通报安德鲁前王子银行同伙朝鲜关联",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "英国首相公布十年发展规划，誓言通过新政权修复紧缩政策的「社会破坏」",
-            "source_media": "BBC News",
-            "source_url": "https://www.bbc.co.uk/news/articles/cm5y14z7rdp5o?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "中国",
-        "items": [
-          {
-            "headline": "习近平启程赴美出席G20峰会，中美元首第四次会晤聚焦五大宏观议题",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "headline": "习总书记警告人工智能泡沫风险，中国头部互联网企业蓄势千亿巨资布局AI",
-            "source_media": "Reuters/International",
-            "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRzNGZ0NyVlpES01pQnpldktkRktHNzR1Tk5QWHduYVgwdXZrUU42LVg1YWxYRFFJdnVfYnlYZXlJVFZSaVZkdjM3UzRmZnQ2RFEwQlFHWGlBNGRPODdEMEJIT2xjdmFnMDU3SXRHUElieTl0SGVQckJybmFFMUtuMjhfdzhYbGE0T2dEcmc5a3FYU19hQU1GM1FVXzRYNUhWQlI0UGNBY2sydWFodmo1NTVEWllmdw?oc=5"
-          },
-          {
-            "headline": "学历神话破灭与就业结构性矛盾：中国顶尖大学生投递数百份简历无果引发热议",
-            "source_media": "BBC中文",
-            "source_url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      {
-        "heading": "马来西亚（古晋·砂拉越）",
-        "items": [
-          {
-            "headline": "阿邦佐哈里在砂拉越选举大胜后再度宣誓就任砂首长，放权Putrajaya谈判筹码大增",
-            "source_media": "Malay Mail / Local",
-            "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVVdFcXFTT09xd21vcGNjVDhVRHBld0xDMzUxUXRuWXc0N0VjakV2elZQSXhVTG9icnY3aTBNT0F1X1VXOGNvMlNaOXNvZFJyQlotMzRxZ3pBWEdKVDFmVlFJSlBSSkNiYnVEaS1RMTBjc0psdlZpSk10ajNZRG9tS3ExYm5kdGF1cUxMY3lTR2JLeThaeHhBMjd4elJpWm91eWlkUlJhb3VXbzFJMEtHUDl6NGtmdzhZVzBzNVBCXzA4Z9IBxwFBVV95cUxNRTJIQlBFS0ZHOGxPa09xbEJQNUt2OEloMEdJOHY0OEdoMmU4TklfTTNOZXVDOExMZTlRbFhnLTdqaDZmV1Z0SEhycVlKZEQzdlhsS2FZNGF6ck41MHdtWE13cHVDb1RXUWswaFhqX09LWjNhSEMzcmRmSHI5NVhVa2E1SmdLaXZ6MnVFV1lJYlJSUTFHc2h5NUtybjJHSHZnX1VJM3FOdkVUY0JYak52NXBsN0xVWUlGMXRTZVBkUk90WEYtUjM4?oc=5"
-          },
-          {
-            "headline": "砂人联党（SUPP）席位稳步增至15席，地方领袖称公众信心重燃非侥幸",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/supps-achievements-not-down-to-luck-leader-cites-renewed-public-confidence/"
-          },
-          {
-            "headline": "古晋双溪阿邦清晨发生轿车冲入河中惊险事故，车内两名女性幸运安然无恙",
-            "source_media": "DayakDaily",
-            "source_url": "https://dayakdaily.com/car-written-off-in-sungai-apong-river-plunge-police-probe-under-road-transport-act/"
           }
         ]
       }
